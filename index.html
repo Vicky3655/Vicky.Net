@@ -1,437 +1,1488 @@
 <!DOCTYPE html>
-
 <html lang="en">
-<head> 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vicky's.Net</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="Vicky2.css">
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4FSZMPRPCL"></script>
-    <script>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vicky's.Net | Web Design &amp; Frontend Development by Chime Victor</title>
+  <meta name="description" content="Custom responsive websites and frontend development for local businesses and brands by Chime Victor Chinagorom. View completed projects and request a project quote.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vicky's.Net | Web Design &amp; Frontend Development">
+  <meta property="og:description" content="Custom responsive websites and frontend development for local businesses and brands. View 10+ completed projects and request a quote.">
+  <meta property="og:image" content="IMG_7215.jpg">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Vicky2.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4FSZMPRPCL"></script>
+  <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-4FSZMPRPCL');
-</script>
-
+  </script>
 </head>
 <body>
-    <nav>
-        <div class="logo"><img src="20250612_011836.jpg">VICKY'S NET</div>
-        <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="floating-nav" aria-label="Primary navigation">
+      <a href="#hero" class="nav-brand">
+        <img src="20250612_011836.jpg" alt="Chime Victor brand emblem" class="nav-brand-avatar" width="42" height="42" referrerpolicy="no-referrer">
+        <span class="title-2">Vicky's.Net</span>
+      </a>
+
+      <div class="nav-desktop-links">
+        <a href="#benefits" class="nav-link title-4" data-nav-section="benefits">Services</a>
+        <a href="#process" class="nav-link title-4" data-nav-section="process">Process</a>
+        <a href="#projects" class="nav-link title-4" data-nav-section="projects">Projects</a>
+        <a href="Resume.html" class="nav-link title-4">Resume</a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="#quote" class="btn-primary button-sm nav-cta">Request a quote</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span class="nav-toggle-lines" aria-hidden="true">
+            <span class="nav-toggle-line"></span>
+            <span class="nav-toggle-line"></span>
+            <span class="nav-toggle-line"></span>
+          </span>
         </button>
-        <div class="links" id="nav-links">
-            <a href="#" onclick="closeMenu()">Home</a>
-            <a href="#about" onclick="closeMenu()">About</a>
-            <a class="secure" href="Resume.html" onclick="closeMenu()">
-             Resume
-            </a>
-            <a href="#services" onclick="closeMenu()">Services</a>
-            <a href="#project" onclick="closeMenu()">Project</a>
-            <a href="#contact" onclick="closeMenu()">Contact</a>
-        </div>
+      </div>
     </nav>
+  </header>
 
-    <section class="hero">
-        <h1>Hey!  I'm</h1>
-        <h2></h2>
-        <p>I am a <span class="span1">passionate web developer and designer.</span></p>
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-links">
+      <a href="#hero" class="mobile-drawer-link title-1" data-drawer-link>Home</a>
+      <a href="#benefits" class="mobile-drawer-link title-1" data-drawer-link>Services</a>
+      <a href="#process" class="mobile-drawer-link title-1" data-drawer-link>Process</a>
+      <a href="#projects" class="mobile-drawer-link title-1" data-drawer-link>Projects</a>
+      <a href="Resume.html" class="mobile-drawer-link title-1" data-drawer-link>Resume</a>
+      <a href="#quote" class="mobile-drawer-link title-1 accent-text" data-drawer-link>Request a project quote</a>
+    </div>
+    <div class="mobile-drawer-footer">
+      <p class="caption-2 muted-text">Chime Victor Chinagorom · Nsukka, Enugu</p>
+      <a href="mailto:chimevictor365@gmail.com" class="body-4 accent-text">chimevictor365@gmail.com</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container-shell hero-grid">
+        <div class="hero-copy-col">
+          <p class="caption-3 accent-text">Web design and frontend development</p>
+          <h1 class="heading-1 hero-gradient-text hero-copy-measure">
+            Websites built for local<br>businesses ready to grow
+          </h1>
+          <p class="body-3 warm-text hero-copy-measure">
+            Crafting fast, mobile-ready websites for fitness studios, restaurants, and service brands designed to turn everyday visitors into paying customers.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#quote" class="btn-primary button-md" id="heroPrimaryCta">
+              <span>Request a project quote</span>
+              <svg width="18" height="18" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                <path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/>
+              </svg>
+            </a>
+
+            <div class="hero-proof">
+              <span class="title-2 hero-proof-count tabular-nums">10+</span>
+              <span class="caption-1 muted-text">Completed websites and digital tools across fitness, dining, commerce, and personal brands</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-visual-card" aria-label="Interactive pleated portrait curtain">
+          <div
+            class="hero-portrait-frame"
+            id="portraitFrame"
+            tabindex="0"
+            aria-label="Interactive pleated portrait curtain. Move cursor or drag horizontally to ripple and gather the curtain folds."
+          >
+            <img
+              src="IMG_7215.jpg"
+              alt="Portrait of web developer and designer Chime Victor Chinagorom"
+              class="hero-portrait-img is-active"
+              data-portrait="0"
+              draggable="false"
+              referrerpolicy="no-referrer"
+            >
+            <img
+              src="Image 3.jpeg"
+              alt="Studio portrait of Chime Victor Chinagorom"
+              class="hero-portrait-img"
+              data-portrait="1"
+              draggable="false"
+              referrerpolicy="no-referrer"
+            >
+            <div class="photo-curtain-stage" id="photoCurtainStage" aria-hidden="true"></div>
+            <div class="hero-portrait-fallback">
+              <span class="title-3">Chime Victor Chinagorom</span>
+              <span class="caption-2">Web Developer and Designer</span>
+            </div>
+          </div>
+          <div class="hero-visual-meta">
+            <div>
+              <p class="body-4">Chime Victor Chinagorom</p>
+              <p class="caption-2 muted-text">Frontend Developer · Enugu</p>
+            </div>
+          </div>
+        </aside>
+      </div>
     </section>
-    <div class="mobile-view">
-    <div>
-        <h1>Hey!  I'm</h1>
-        <h2>Chime Victor</h2>
-        <p>I am a <span class="span1">passionate web developer and designer.</span></p>
-    </div>
-</div>
 
-
-
-<section class="about" id="about">
-    <div class="about-image">
-        <div class="about-slideshow" id="aboutSlideshow">
-            <img src="IMG_7215.jpg" alt="Vicky's Photo" class="slide active"
-                 onerror="this.classList.add('img-error'); console.warn('About slideshow: could not load \u201c' + this.getAttribute('src') + '\u201d — check the file actually exists next to index.html with this exact name and capitalization.');">
-            <img src="Image 3.jpeg" alt="Vicky's Photo 3" class="slide"
-                 onerror="this.classList.add('img-error'); console.warn('About slideshow: could not load \u201c' + this.getAttribute('src') + '\u201d — check the file actually exists next to index.html with this exact name and capitalization.');">
+    <!-- Problem to Solution & Outcome-Driven Benefits -->
+    <section id="benefits" class="section-block section-surface reveal-section">
+      <div class="container-shell">
+        <div class="section-header">
+          <p class="caption-3 accent-text">Services and outcomes</p>
+          <h2 class="heading-2">Built to solve what holds local brand websites back</h2>
+          <p class="body-3 muted-text">Clear structure, reliable frontend code, and consistent visuals tailored to how your customers browse and buy.</p>
         </div>
-    </div>
-        <div class="about-content">
-            <h2>About Me</h2>
-            <p>Hello! I'm Vicky, a passionate web developer and designer with expertise in creating responsive and user-friendly websites.<br> I specialize in front-end development using HTML, CSS, and JavaScript.</br></p>
-        <div class="info-table">
-            <div class="info-row">
-                <span class="label">Name:</span>
-                <span class="value">Chime Victor Chinagorom</span>
+
+        <div class="problem-solution-grid">
+          <article class="problem-card">
+            <p class="caption-3 muted-text">The common blocker</p>
+            <h3 class="heading-5">Generic templates hide what makes your business credible</h3>
+            <p class="body-3 muted-text">Local businesses lose real inquiries when visitors hit cramped mobile layouts, slow pages, or unclear contact paths.</p>
+          </article>
+          <article class="solution-card">
+            <p class="caption-3 accent-text">The direct solution</p>
+            <h3 class="heading-5">Custom pages organized around one clear customer action</h3>
+            <p class="body-3 warm-text">Every build pairs thoughtful brand presentation with clean HTML, CSS, and JavaScript so visitors know what you offer and reach out fast.</p>
+          </article>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card">
+            <div class="benefit-icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor">
+                <path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,16V96H40V56ZM40,112H96v88H40Zm176,88H112V112H216v88Z"/>
+              </svg>
             </div>
-            <div class="info-row">
-                <span class="label">Date of Birth:</span>
-                <span class="value">January 04, 2-_-</span>
+            <div class="benefit-copy">
+              <h3 class="heading-6">Web design</h3>
+              <p class="body-6 muted-text">Purposeful layouts shaped around your business so customers locate menus, services, and quote paths without friction.</p>
             </div>
-            <div class="info-row">
-                <span class="label">Address:</span>
-                <span class="value">University of Nigeria, Nsukka, Enugu</span>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor">
+                <path d="M69.12,94.15,28.5,128l40.62,33.85a8,8,0,1,1-10.24,12.29l-48-40a8,8,0,0,1,0-12.29l48-40a8,8,0,0,1,10.24,12.3Zm176,27.7-48-40a8,8,0,1,0-10.24,12.3L227.5,128l-40.62,33.85a8,8,0,1,0,10.24,12.29l48-40a8,8,0,0,0,0-12.29ZM162.73,32.48a8,8,0,0,0-10.25,4.79l-64,176a8,8,0,0,0,4.79,10.26A8.14,8.14,0,0,0,96,224a8,8,0,0,0,7.52-5.27l64-176A8,8,0,0,0,162.73,32.48Z"/>
+              </svg>
             </div>
-            <div class="info-row">
-                <span class="label">Zip Code:</span>
-                <span class="value">1000</span>
+            <div class="benefit-copy">
+              <h3 class="heading-6">Web development</h3>
+              <p class="body-6 muted-text">Responsive HTML, CSS, and JavaScript built from scratch for smooth navigation across phones, tablets, and desktops.</p>
             </div>
-            <div class="info-row">
-                <span class="label">Email:</span>
-                <span class="value">chimevictor365@gmail.com</span>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor">
+                <path d="M176,232a8,8,0,0,1-8,8H88a8,8,0,0,1,0-16h80A8,8,0,0,1,176,232Zm40-128a87.55,87.55,0,0,1-33.64,69.21A16.24,16.24,0,0,0,176,186v6a16,16,0,0,1-16,16H96a16,16,0,0,1-16-16v-6a16,16,0,0,0-6.23-12.66A87.59,87.59,0,0,1,40,104.49C39.74,56.83,78.26,17.14,125.88,16A88,88,0,0,1,216,104Zm-16,0a72,72,0,0,0-73.74-72c-39,.92-70.47,33.39-70.26,72.39a71.65,71.65,0,0,0,27.64,56.3A32,32,0,0,1,96,186v6h64v-6a32.15,32.15,0,0,1,12.47-25.35A71.65,71.65,0,0,0,200,104Zm-16.11-9.34a57.6,57.6,0,0,0-46.56-46.55,8,8,0,0,0-2.66,15.78c16.57,2.79,30.63,16.85,33.44,33.45A8,8,0,0,0,176,104a9,9,0,0,0,1.35-.11A8,8,0,0,0,183.89,94.66Z"/>
+              </svg>
             </div>
-            <div class="info-row">
-                <span class="label">Phone:</span>
-                <span class="value">08133876786</span>
+            <div class="benefit-copy">
+              <h3 class="heading-6">Product strategy</h3>
+              <p class="body-6 muted-text">Practical page structure and clear user flows that help local businesses turn site traffic into bookings and sales.</p>
             </div>
-        </div>
+          </article>
 
-        <div class="stats">
-            <span class="count">10+</span> Project complete
-        </div>
-        <button>DOWNLOAD CV</button>
-    </div>
-</section>
-
-<section class="services" id="services">
-    <h1 class="serve">Services</h1>
-    <p class="serve1">I offer a wide range of services to help you achieve your goals.</p>
-    
-    <div class="contain">
-        <div class="every">
-            <div class="container">
-                <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-  <path fill-rule="evenodd" d="M10.5 3.75a6.75 6.75 0 1 0 0 13.5 6.75 6.75 0 0 0 0-13.5ZM2.25 10.5a8.25 8.25 0 1 1 14.59 5.28l4.69 4.69a.75.75 0 1 1-1.06 1.06l-4.69-4.69A8.25 8.25 0 0 1 2.25 10.5Z" clip-rule="evenodd" />
-</svg>     
-                <h2>Web Design</h2>
-                <p>Creating visually appealing and user-friendly website designs that enhance user experience and engagement.</p>
+          <article class="benefit-card">
+            <div class="benefit-icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor">
+                <path d="M200.77,53.89A103.27,103.27,0,0,0,128,24h-1.07A104,104,0,0,0,24,128c0,43,26.58,79.06,69.36,94.17A32,32,0,0,0,136,192a16,16,0,0,1,16-16h46.21a31.81,31.81,0,0,0,31.2-24.88,104.43,104.43,0,0,0,2.59-24A103.28,103.28,0,0,0,200.77,53.89Zm13,93.71A15.89,15.89,0,0,1,198.21,160H152a32,32,0,0,0-32,32,16,16,0,0,1-21.31,15.07C62.49,194.3,40,164,40,128a88,88,0,0,1,87.09-88h.9a88.35,88.35,0,0,1,88,87.25A88.86,88.86,0,0,1,213.81,147.6ZM140,76a12,12,0,1,1-12-12A12,12,0,0,1,140,76ZM96,100A12,12,0,1,1,84,88,12,12,0,0,1,96,100Zm0,56a12,12,0,1,1-12-12A12,12,0,0,1,96,156Zm88-56a12,12,0,1,1-12-12A12,12,0,0,1,184,100Z"/>
+              </svg>
             </div>
-    
-            <div class="container">
-                <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-  <path fill-rule="evenodd" d="M11.078 2.25c-.917 0-1.699.663-1.85 1.567L9.05 4.889c-.02.12-.115.26-.297.348a7.493 7.493 0 0 0-.986.57c-.166.115-.334.126-.45.083L6.3 5.508a1.875 1.875 0 0 0-2.282.819l-.922 1.597a1.875 1.875 0 0 0 .432 2.385l.84.692c.095.078.17.229.154.43a7.598 7.598 0 0 0 0 1.139c.015.2-.059.352-.153.43l-.841.692a1.875 1.875 0 0 0-.432 2.385l.922 1.597a1.875 1.875 0 0 0 2.282.818l1.019-.382c.115-.043.283-.031.45.082.312.214.641.405.985.57.182.088.277.228.297.35l.178 1.071c.151.904.933 1.567 1.85 1.567h1.844c.916 0 1.699-.663 1.85-1.567l.178-1.072c.02-.12.114-.26.297-.349.344-.165.673-.356.985-.57.167-.114.335-.125.45-.082l1.02.382a1.875 1.875 0 0 0 2.28-.819l.923-1.597a1.875 1.875 0 0 0-.432-2.385l-.84-.692c-.095-.078-.17-.229-.154-.43a7.614 7.614 0 0 0 0-1.139c-.016-.2.059-.352.153-.43l.84-.692c.708-.582.891-1.59.433-2.385l-.922-1.597a1.875 1.875 0 0 0-2.282-.818l-1.02.382c-.114.043-.282.031-.449-.083a7.49 7.49 0 0 0-.985-.57c-.183-.087-.277-.227-.297-.348l-.179-1.072a1.875 1.875 0 0 0-1.85-1.567h-1.843ZM12 15.75a3.75 3.75 0 1 0 0-7.5 3.75 3.75 0 0 0 0 7.5Z" clip-rule="evenodd" />
-</svg>
-                <h2>Web Development</h2>
-                <p>Building functional and interactive websites using modern web technologies to meet client requirements and deliver seamless user experience</p>
+            <div class="benefit-copy">
+              <h3 class="heading-6">Branding</h3>
+              <p class="body-6 muted-text">Memorable visual systems, color palettes, and typography that keep your storefront and digital presence unified.</p>
             </div>
+          </article>
 
-            <div class="container">
-                <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-  <path d="M12 9a3.75 3.75 0 1 0 0 7.5A3.75 3.75 0 0 0 12 9Z" />
-  <path fill-rule="evenodd" d="M9.344 3.071a49.52 49.52 0 0 1 5.312 0c.967.052 1.83.585 2.332 1.39l.821 1.317c.24.383.645.643 1.11.71.386.054.77.113 1.152.177 1.432.239 2.429 1.493 2.429 2.909V18a3 3 0 0 1-3 3h-15a3 3 0 0 1-3-3V9.574c0-1.416.997-2.67 2.429-2.909.382-.064.766-.123 1.151-.178a1.56 1.56 0 0 0 1.11-.71l.822-1.315a2.942 2.942 0 0 1 2.332-1.39ZM6.75 12.75a5.25 5.25 0 1 1 10.5 0 5.25 5.25 0 0 1-10.5 0Zm12-1.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Z" clip-rule="evenodd" />
-</svg>
-                <h2>Photography</h2>
-                <p>Professional photography services for products,portraits and brand imagery</p>
+          <article class="benefit-card">
+            <div class="benefit-icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor">
+                <path d="M208,56H180.28L166.65,35.56A8,8,0,0,0,160,32H96a8,8,0,0,0-6.65,3.56L75.71,56H48A24,24,0,0,0,24,80V192a24,24,0,0,0,24,24H208a24,24,0,0,0,24-24V80A24,24,0,0,0,208,56Zm8,136a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V80a8,8,0,0,1,8-8H80a8,8,0,0,0,6.66-3.56L100.28,48h55.43l13.63,20.44A8,8,0,0,0,176,72h32a8,8,0,0,1,8,8ZM128,88a44,44,0,1,0,44,44A44.05,44.05,0,0,0,128,88Zm0,72a28,28,0,1,1,28-28A28,28,0,0,1,128,160Z"/>
+              </svg>
             </div>
-        </div>
-
-            <div class="every1">
-                <div class="container">
-                    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-  <path d="M12 .75a8.25 8.25 0 0 0-4.135 15.39c.686.398 1.115 1.008 1.134 1.623a.75.75 0 0 0 .577.706c.352.083.71.148 1.074.195.323.041.6-.218.6-.544v-4.661a6.714 6.714 0 0 1-.937-.171.75.75 0 1 1 .374-1.453 5.261 5.261 0 0 0 2.626 0 .75.75 0 1 1 .374 1.452 6.712 6.712 0 0 1-.937.172v4.66c0 .327.277.586.6.545.364-.047.722-.112 1.074-.195a.75.75 0 0 0 .577-.706c.02-.615.448-1.225 1.134-1.623A8.25 8.25 0 0 0 12 .75Z" />
-  <path fill-rule="evenodd" d="M9.013 19.9a.75.75 0 0 1 .877-.597 11.319 11.319 0 0 0 4.22 0 .75.75 0 1 1 .28 1.473 12.819 12.819 0 0 1-4.78 0 .75.75 0 0 1-.597-.876ZM9.754 22.344a.75.75 0 0 1 .824-.668 13.682 13.682 0 0 0 2.844 0 .75.75 0 1 1 .156 1.492 15.156 15.156 0 0 1-3.156 0 .75.75 0 0 1-.668-.824Z" clip-rule="evenodd" />
-</svg>
-                    <h2>Product Strategy</h2>
-                    <p>Developing effective product strategies to drive business growth and success.</p>
-                </div>
-
-                <div class="container">
-                    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-  <path fill-rule="evenodd" d="M2.25 2.25a.75.75 0 0 0 0 1.5H3v10.5a3 3 0 0 0 3 3h1.21l-1.172 3.513a.75.75 0 0 0 1.424.474l.329-.987h8.418l.33.987a.75.75 0 0 0 1.422-.474l-1.17-3.513H18a3 3 0 0 0 3-3V3.75h.75a.75.75 0 0 0 0-1.5H2.25Zm6.04 16.5.5-1.5h6.42l.5 1.5H8.29Zm7.46-12a.75.75 0 0 0-1.5 0v6a.75.75 0 0 0 1.5 0v-6Zm-3 2.25a.75.75 0 0 0-1.5 0v3.75a.75.75 0 0 0 1.5 0V9Zm-3 2.25a.75.75 0 0 0-1.5 0v1.5a.75.75 0 0 0 1.5 0v-1.5Z" clip-rule="evenodd" />
-</svg>
-                    <h2>Branding</h2>
-                    <p>Crafting memorable brand identities that resonate with your target audience</p>
-                </div>
+            <div class="benefit-copy">
+              <h3 class="heading-6">Photography</h3>
+              <p class="body-6 muted-text">Dedicated product photography, portraits, and brand imagery that build immediate credibility with local audiences.</p>
             </div>
-    </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-</section>
+    <!-- Mandatory Tagline Reveal Section (B11) -->
+    <section class="tagline-section" aria-label="Core promise statement">
+      <div class="container-shell">
+        <div class="tagline-wrap" id="taglineSection">
+          <p class="caption-3 accent-text">Why clarity wins</p>
+          <h2 class="heading-2 tagline-text" id="taglineText">
+            Your website should earn trust<br>before a customer ever calls.
+          </h2>
+        </div>
+      </div>
+    </section>
 
-<section class="project" id="project">
-    <h1 class="serve">Projects</h1>
-    <p class="serve1">Here are some pictorial representations of my recent projects that showcase my skills and expertise.</p>
-
-    <div class="project-container">
-        <div class="project-card">
-            <a href="https://vicky3655.github.io/Power/"><img src="Fitness update.jpg" alt="Project 1"></a>
-            <h2>First project @ Fir.net(Power house)</h2>
-            <p>Created a power house website for a local fitness school showcasing their services and facilities.</p>
-        </div>
-        <div class="project-card">
-            <a href="https://vicky3655.github.io/Feedin.Net/"><img src="project one.png" alt="Project 2"></a>
-            <h2>Second project @ Feedin.net(Feedin Resturant)</h2>
-            <p>Designed and developed a responsive website for a local restaurant to showcase their menu and services.</p>
-        </div>
-        <div class="project-card">
-            <a href="https://vicky3655.github.io/My-Portfolio/"><img src="Annotation 2026-09-20 194624.jpg" alt="Project 3"></a>
-            <h2>Another Project @ My portfolio (Maryann's Portfolio)</h2>
-            <p>Still crearting outstanding portfolio's for Private Service Business Owners.</p>
-        </div>
-         <div class="project-card">
-            <a href="https://incomparable-granita-bcc3db.netlify.app/"><img src="Annotation ooooo.jpg" alt="Project 4"></a>
-            <h2>Demo Project @ Mises AI: Your kitchen Assitant Bot </h2>
-            <p>Building Status = Ongoing Buildup, API integration for Login and Account making complete.</p>
-        </div>
-         <div class="project-card">
-            <a href="https://t.me/Nexbuy4bot"><img src="Annotation 2026-09-20 195319.jpg" alt="Project 2"></a>
-            <h2>Partnered with Nexbuy on a Complete Work</h2>
-            <p>Designed and developed an E-Commerce responsive app in effect easy property ownnership in UNN</p>
-        </div>
-        
-       
-    </div>
-    <h3 class="serve1">Available on <a href="https://github.com/Vicky3655">GitHub</a> and <a href="mailto:chimevictor365@gmail.com">Google</a></h3>
-    <div class="con">
-        <img src="github.png">
-        <img src="google-plus.png">
-        
-    </div>
-</section>
-
-<section class="contact" id="contact">
-    <h1 class="serve">Contact Me</h1>
-    <p class="serve1">Feel free to reach out to me for any inquiries or collaborations. I'm always open to new opportunities and connections.</p>
-    <div class="contact-info">
-        <div class="contact-item">
-            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-  <path d="M19.006 3.705a.75.75 0 1 0-.512-1.41L6 6.838V3a.75.75 0 0 0-.75-.75h-1.5A.75.75 0 0 0 3 3v4.93l-1.006.365a.75.75 0 0 0 .512 1.41l16.5-6Z" />
-  <path fill-rule="evenodd" d="M3.019 11.114 18 5.667v3.421l4.006 1.457a.75.75 0 1 1-.512 1.41l-.494-.18v8.475h.75a.75.75 0 0 1 0 1.5H2.25a.75.75 0 0 1 0-1.5H3v-9.129l.019-.007ZM18 20.25v-9.566l1.5.546v9.02H18Zm-9-6a.75.75 0 0 0-.75.75v4.5c0 .414.336.75.75.75h3a.75.75 0 0 0 .75-.75V15a.75.75 0 0 0-.75-.75H9Z" clip-rule="evenodd" />
-</svg>
-            <h2>Address</h2>
-            <p>University of Nigeria, Nsukka, Enugu</p>
+    <!-- How It Works (3 Steps) -->
+    <section id="process" class="section-block section-surface reveal-section">
+      <div class="container-shell">
+        <div class="section-header">
+          <p class="caption-3 accent-text">How it works</p>
+          <h2 class="heading-2">From initial brief to a live business website in three steps</h2>
+          <p class="body-3 muted-text">A straightforward working rhythm with clear milestones and zero technical guesswork.</p>
         </div>
 
-        <div class="contact-item">
-            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-  <path fill-rule="evenodd" d="M1.5 4.5a3 3 0 0 1 3-3h1.372c.86 0 1.61.586 1.819 1.42l1.105 4.423a1.875 1.875 0 0 1-.694 1.955l-1.293.97c-.135.101-.164.249-.126.352a11.285 11.285 0 0 0 6.697 6.697c.103.038.25.009.352-.126l.97-1.293a1.875 1.875 0 0 1 1.955-.694l4.423 1.105c.834.209 1.42.959 1.42 1.82V19.5a3 3 0 0 1-3 3h-2.25C8.552 22.5 1.5 15.448 1.5 6.75V4.5Z" clip-rule="evenodd" />
-</svg>
-            <h2>Phone</h2>
-            <p>08133876786</p>
+        <div class="steps-grid">
+          <article class="step-card">
+            <p class="heading-4 step-number tabular-nums">01</p>
+            <h3 class="heading-5">Share your project goals</h3>
+            <p class="body-6 muted-text">Describe your business, target customers, and timeline in the quote form to receive a tailored scope outline.</p>
+          </article>
+
+          <article class="step-card">
+            <p class="heading-4 step-number tabular-nums">02</p>
+            <h3 class="heading-5">Review design and build</h3>
+            <p class="body-6 muted-text">Preview interactive layouts on both mobile and desktop screens so copy, imagery, and navigation match your brand.</p>
+          </article>
+
+          <article class="step-card">
+            <p class="heading-4 step-number tabular-nums">03</p>
+            <h3 class="heading-5">Launch your live site</h3>
+            <p class="body-6 muted-text">Publish a fast, accessible website ready for customer inquiries, reservations, and search discovery.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work & Proof -->
+    <section id="projects" class="section-block reveal-section">
+      <div class="container-shell">
+        <div class="projects-header-row">
+          <div class="section-header">
+            <p class="caption-3 accent-text">Selected work</p>
+            <h2 class="heading-2">Recent websites and prototypes built for real teams</h2>
+            <p class="body-3 muted-text">Inspect live previews or open any project directly to review responsive layout and flow.</p>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn button-sm" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn button-sm" data-filter="business" aria-pressed="false">Business sites</button>
+            <button type="button" class="filter-btn button-sm" data-filter="portfolio" aria-pressed="false">Portfolios</button>
+            <button type="button" class="filter-btn button-sm" data-filter="app" aria-pressed="false">Web apps</button>
+          </div>
         </div>
 
-        <div class="contact-item">
-            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-  <path d="M3.478 2.404a.75.75 0 0 0-.926.941l2.432 7.905H13.5a.75.75 0 0 1 0 1.5H4.984l-2.432 7.905a.75.75 0 0 0 .926.94 60.519 60.519 0 0 0 18.445-8.986.75.75 0 0 0 0-1.218A60.517 60.517 0 0 0 3.478 2.404Z" />
-</svg>
-            <h2>Email</h2>
-            <p><a href="mailto:chimevictor365@gmail.com">chimevictor365@gmail.com</a></p>
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card" data-category="business">
+            <button
+              type="button"
+              class="project-thumb-btn"
+              data-lightbox-title="Power House fitness school"
+              data-lightbox-meta="Business site · Fir.net"
+              data-lightbox-desc="Created a dedicated website for a local fitness school showcasing training services, class schedules, and member facilities."
+              data-lightbox-img="Fitness update.jpg"
+              data-lightbox-url="https://vicky3655.github.io/Power/"
+              aria-label="Preview Power House fitness school website screenshot"
+            >
+              <img src="Fitness update.jpg" alt="Power House fitness school website interface" class="project-thumb-img" referrerpolicy="no-referrer">
+              <span class="project-thumb-fallback caption-2">Power House preview unavailable</span>
+            </button>
+            <div class="project-body">
+              <div class="project-meta caption-4">
+                <span>Business site</span>
+                <span aria-hidden="true">·</span>
+                <span>Power House</span>
+              </div>
+              <h3 class="heading-5">Power House fitness school</h3>
+              <p class="body-6 muted-text">Created a dedicated website for a local fitness school showcasing their training services and facilities.</p>
+              <div class="project-actions">
+                <a href="https://vicky3655.github.io/Power/" target="_blank" rel="noopener noreferrer" class="project-text-link button-sm">
+                  <span>Visit live site</span>
+                  <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                    <path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/>
+                  </svg>
+                </a>
+                <button
+                  type="button"
+                  class="btn-secondary button-sm"
+                  data-lightbox-title="Power House fitness school"
+                  data-lightbox-meta="Business site · Fir.net"
+                  data-lightbox-desc="Created a dedicated website for a local fitness school showcasing training services, class schedules, and member facilities."
+                  data-lightbox-img="Fitness update.jpg"
+                  data-lightbox-url="https://vicky3655.github.io/Power/"
+                >
+                  Inspect
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="business">
+            <button
+              type="button"
+              class="project-thumb-btn"
+              data-lightbox-title="Feedin Restaurant"
+              data-lightbox-meta="Business site · Feedin.net"
+              data-lightbox-desc="Designed and developed a responsive website for a local restaurant to showcase their menu, pricing, and dining services."
+              data-lightbox-img="project one.png"
+              data-lightbox-url="https://vicky3655.github.io/Feedin.Net/"
+              aria-label="Preview Feedin Restaurant website screenshot"
+            >
+              <img src="project one.png" alt="Feedin Restaurant responsive menu website" class="project-thumb-img" referrerpolicy="no-referrer">
+              <span class="project-thumb-fallback caption-2">Feedin Restaurant preview unavailable</span>
+            </button>
+            <div class="project-body">
+              <div class="project-meta caption-4">
+                <span>Business site</span>
+                <span aria-hidden="true">·</span>
+                <span>Feedin.net</span>
+              </div>
+              <h3 class="heading-5">Feedin Restaurant</h3>
+              <p class="body-6 muted-text">Designed and developed a responsive website for a local restaurant to showcase their menu and dining services.</p>
+              <div class="project-actions">
+                <a href="https://vicky3655.github.io/Feedin.Net/" target="_blank" rel="noopener noreferrer" class="project-text-link button-sm">
+                  <span>Visit live site</span>
+                  <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                    <path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/>
+                  </svg>
+                </a>
+                <button
+                  type="button"
+                  class="btn-secondary button-sm"
+                  data-lightbox-title="Feedin Restaurant"
+                  data-lightbox-meta="Business site · Feedin.net"
+                  data-lightbox-desc="Designed and developed a responsive website for a local restaurant to showcase their menu, pricing, and dining services."
+                  data-lightbox-img="project one.png"
+                  data-lightbox-url="https://vicky3655.github.io/Feedin.Net/"
+                >
+                  Inspect
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="portfolio">
+            <button
+              type="button"
+              class="project-thumb-btn"
+              data-lightbox-title="Maryann's Portfolio"
+              data-lightbox-meta="Portfolio · Private service brand"
+              data-lightbox-desc="Built an editorial portfolio tailored for a private service business owner to present expertise and attract client bookings."
+              data-lightbox-img="Annotation 2026-09-20 194624.jpg"
+              data-lightbox-url="https://vicky3655.github.io/My-Portfolio/"
+              aria-label="Preview Maryann's Portfolio screenshot"
+            >
+              <img src="Annotation 2026-09-20 194624.jpg" alt="Maryann's personal portfolio website design" class="project-thumb-img" referrerpolicy="no-referrer">
+              <span class="project-thumb-fallback caption-2">Maryann's Portfolio preview unavailable</span>
+            </button>
+            <div class="project-body">
+              <div class="project-meta caption-4">
+                <span>Portfolio</span>
+                <span aria-hidden="true">·</span>
+                <span>Private service brand</span>
+              </div>
+              <h3 class="heading-5">Maryann's Portfolio</h3>
+              <p class="body-6 muted-text">Creating clear, high trust portfolio sites for private service business owners and independent consultants.</p>
+              <div class="project-actions">
+                <a href="https://vicky3655.github.io/My-Portfolio/" target="_blank" rel="noopener noreferrer" class="project-text-link button-sm">
+                  <span>Visit live site</span>
+                  <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                    <path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/>
+                  </svg>
+                </a>
+                <button
+                  type="button"
+                  class="btn-secondary button-sm"
+                  data-lightbox-title="Maryann's Portfolio"
+                  data-lightbox-meta="Portfolio · Private service brand"
+                  data-lightbox-desc="Built an editorial portfolio tailored for a private service business owner to present expertise and attract client bookings."
+                  data-lightbox-img="Annotation 2026-09-20 194624.jpg"
+                  data-lightbox-url="https://vicky3655.github.io/My-Portfolio/"
+                >
+                  Inspect
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="app">
+            <button
+              type="button"
+              class="project-thumb-btn"
+              data-lightbox-title="Mises AI kitchen assistant"
+              data-lightbox-meta="Web app · Demo prototype"
+              data-lightbox-desc="Ongoing web application build featuring completed authentication and account API integration for a kitchen assistant bot."
+              data-lightbox-img="Annotation ooooo.jpg"
+              data-lightbox-url="https://incomparable-granita-bcc3db.netlify.app/"
+              aria-label="Preview Mises AI kitchen assistant screenshot"
+            >
+              <img src="Annotation ooooo.jpg" alt="Mises AI kitchen assistant web application interface" class="project-thumb-img" referrerpolicy="no-referrer">
+              <span class="project-thumb-fallback caption-2">Mises AI preview unavailable</span>
+            </button>
+            <div class="project-body">
+              <div class="project-meta caption-4">
+                <span>Web app</span>
+                <span aria-hidden="true">·</span>
+                <span>Mises AI</span>
+              </div>
+              <h3 class="heading-5">Mises AI kitchen assistant</h3>
+              <p class="body-6 muted-text">Ongoing web buildup with completed API integration for account creation and user sign in flows.</p>
+              <div class="project-actions">
+                <a href="https://incomparable-granita-bcc3db.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-text-link button-sm">
+                  <span>Visit live demo</span>
+                  <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                    <path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/>
+                  </svg>
+                </a>
+                <button
+                  type="button"
+                  class="btn-secondary button-sm"
+                  data-lightbox-title="Mises AI kitchen assistant"
+                  data-lightbox-meta="Web app · Demo prototype"
+                  data-lightbox-desc="Ongoing web application build featuring completed authentication and account API integration for a kitchen assistant bot."
+                  data-lightbox-img="Annotation ooooo.jpg"
+                  data-lightbox-url="https://incomparable-granita-bcc3db.netlify.app/"
+                >
+                  Inspect
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="app">
+            <button
+              type="button"
+              class="project-thumb-btn"
+              data-lightbox-title="Nexbuy commerce app"
+              data-lightbox-meta="Web app · Partnered build"
+              data-lightbox-desc="Designed and developed a responsive digital commerce application simplifying property ownership across the UNN campus."
+              data-lightbox-img="Annotation 2026-09-20 195319.jpg"
+              data-lightbox-url="https://t.me/Nexbuy4bot"
+              aria-label="Preview Nexbuy commerce app screenshot"
+            >
+              <img src="Annotation 2026-09-20 195319.jpg" alt="Nexbuy responsive campus commerce application" class="project-thumb-img" referrerpolicy="no-referrer">
+              <span class="project-thumb-fallback caption-2">Nexbuy preview unavailable</span>
+            </button>
+            <div class="project-body">
+              <div class="project-meta caption-4">
+                <span>Web app</span>
+                <span aria-hidden="true">·</span>
+                <span>Nexbuy partnership</span>
+              </div>
+              <h3 class="heading-5">Nexbuy campus commerce</h3>
+              <p class="body-6 muted-text">Partnered to design and build a responsive digital commerce app supporting easy property ownership in UNN.</p>
+              <div class="project-actions">
+                <a href="https://t.me/Nexbuy4bot" target="_blank" rel="noopener noreferrer" class="project-text-link button-sm">
+                  <span>Open project</span>
+                  <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                    <path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/>
+                  </svg>
+                </a>
+                <button
+                  type="button"
+                  class="btn-secondary button-sm"
+                  data-lightbox-title="Nexbuy commerce app"
+                  data-lightbox-meta="Web app · Partnered build"
+                  data-lightbox-desc="Designed and developed a responsive digital commerce application simplifying property ownership across the UNN campus."
+                  data-lightbox-img="Annotation 2026-09-20 195319.jpg"
+                  data-lightbox-url="https://t.me/Nexbuy4bot"
+                >
+                  Inspect
+                </button>
+              </div>
+            </div>
+          </article>
         </div>
 
-        <div class="contact-item">
-            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-  <path fill-rule="evenodd" d="M4.848 2.771A49.144 49.144 0 0 1 12 2.25c2.43 0 4.817.178 7.152.52 1.978.292 3.348 2.024 3.348 3.97v6.02c0 1.946-1.37 3.678-3.348 3.97-1.94.284-3.916.455-5.922.505a.39.39 0 0 0-.266.112L8.78 21.53A.75.75 0 0 1 7.5 21v-3.955a48.842 48.842 0 0 1-2.652-.316c-1.978-.29-3.348-2.024-3.348-3.97V6.741c0-1.946 1.37-3.68 3.348-3.97Z" clip-rule="evenodd" />
-</svg>
-            <h2>Whatsapp</h2>
-            <p><a href="https://wa.me/2348133876786">+234 813 387 6786</a></p>
+        <div class="projects-empty" id="projectsEmpty">
+          <p class="title-2">No projects match this filter</p>
+          <p class="body-6 muted-text">Reset the category filter to view all five featured builds.</p>
+          <button type="button" class="btn-secondary button-sm" id="resetFilterBtn">Show all projects</button>
         </div>
 
-    </div>
-</section>
+        <!-- About & Verified Credentials Adjacent to Projects -->
+        <aside class="about-proof-panel" aria-label="Developer profile and credentials">
+          <div class="benefit-copy">
+            <p class="caption-3 accent-text">About the developer</p>
+            <h3 class="heading-4">Chime Victor Chinagorom</h3>
+            <p class="body-3 muted-text">
+              I am Vicky, a frontend web developer and designer based at the University of Nigeria, Nsukka, specializing in responsive HTML, CSS, and JavaScript interfaces for growing businesses.
+            </p>
+            <div class="quote-dispatch-actions">
+              <a href="Resume.html" class="btn-secondary button-sm">View full resume</a>
+              <a href="https://github.com/Vicky3655" target="_blank" rel="noopener noreferrer" class="btn-secondary button-sm">GitHub profile</a>
+            </div>
+          </div>
 
+          <div class="about-details-list">
+            <div class="about-detail-box">
+              <span class="caption-4 muted-text">Completed work</span>
+              <span class="title-2 accent-text tabular-nums">10+ projects</span>
+            </div>
+            <div class="about-detail-box">
+              <span class="caption-4 muted-text">Location</span>
+              <span class="title-3">Nsukka, Enugu State</span>
+            </div>
+            <div class="about-detail-box">
+              <span class="caption-4 muted-text">Core stack</span>
+              <span class="title-3">HTML, CSS, JavaScript</span>
+            </div>
+            <div class="about-detail-box">
+              <span class="caption-4 muted-text">Direct phone</span>
+              <span class="title-3 tabular-nums">+234 813 387 6786</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
 
-<footer>
-    <div class="footer-content">
-        <div class="footer-content1">
-            <h1>About</h1>
-            <p>Vicky's.Net is a personal portfolio website that showcases the skills, projects, and contact information of Me, a passionate web developer and designer.</p>
-        </div>
-        <div class="footer-content1">
-            <h1>Links</h1>
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="Resume.html">Resume</a></li>
-                <li><a href="#project">Project</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </div>
-        <div class="footer-content1">
-            <h1>Services</h1>
-            <ul>
-                <li><a href="#">Web Design</a></li>
-                <li><a href="#">Web Development</a></li>
-                <li><a href="#">Photography</a></li>
-                <li><a href="#">Product Strategy</a></li>
-                <li><a href="#">Branding</a></li>
-            </ul>
-        </div>
-        <div class="footer-content1">
-            <h1>Have a Question?</h1>
-            <li>
-                <a href="mailto:chimevictor365@gmail.com">Send an Email</a>
+    <!-- Risk Reversal & Primary Quote Form -->
+    <section id="quote" class="section-block section-surface reveal-section">
+      <div class="container-shell quote-grid">
+        <div class="risk-reversal-stack">
+          <div class="section-header">
+            <p class="caption-3 accent-text">Request a quote</p>
+            <h2 class="heading-2">Tell me what your business needs online</h2>
+            <p class="body-3 muted-text">Share a few details about your goals and get a practical project estimate before committing to a build.</p>
+          </div>
+
+          <ul class="risk-list">
+            <li class="risk-item">
+              <svg class="risk-item-icon" width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                <path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/>
+              </svg>
+              <div>
+                <p class="body-4">Clear scope estimate before kickoff</p>
+                <p class="caption-2 muted-text">Review timeline and deliverables upfront with no obligation.</p>
+              </div>
             </li>
+            <li class="risk-item">
+              <svg class="risk-item-icon" width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                <path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/>
+              </svg>
+              <div>
+                <p class="body-4">Milestone previews on phone and desktop</p>
+                <p class="caption-2 muted-text">Approve every layout and section directly in your browser before launch.</p>
+              </div>
+            </li>
+            <li class="risk-item">
+              <svg class="risk-item-icon" width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                <path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/>
+              </svg>
+              <div>
+                <p class="body-4">Direct communication with the builder</p>
+                <p class="caption-2 muted-text">Work straight with Chime Victor via email or WhatsApp.</p>
+              </div>
+            </li>
+          </ul>
+
+          <div class="direct-channels">
+            <a href="mailto:chimevictor365@gmail.com" class="btn-secondary button-sm">
+              <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                <path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48Zm-96,85.15L52.57,64H203.43ZM98.71,128,40,181.81V74.19Zm11.84,10.85,12,11.05a8,8,0,0,0,10.82,0l12-11.05,58,53.15H52.57ZM157.29,128,216,74.18V181.82Z"/>
+              </svg>
+              <span>chimevictor365@gmail.com</span>
+            </a>
+            <a href="https://wa.me/2348133876786" target="_blank" rel="noopener noreferrer" class="btn-secondary button-sm">
+              <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                <path d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72,24,24,0,0,1,19.29-23.54l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.61-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/>
+              </svg>
+              <span>WhatsApp +234 813 387 6786</span>
+            </a>
+          </div>
         </div>
 
+        <div class="quote-form-card">
+          <div class="form-status-banner" id="formBanner" role="alert" aria-live="polite">
+            <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+              <path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm-8-80V80a8,8,0,0,1,16,0v56a8,8,0,0,1-16,0Zm20,36a12,12,0,1,1-12-12A12,12,0,0,1,140,172Z"/>
+            </svg>
+            <span class="caption-2" id="formBannerText"></span>
+          </div>
+
+          <form class="quote-form" id="quoteForm" novalidate>
+            <div class="form-field">
+              <label for="clientName" class="form-label body-4">Your full name</label>
+              <input
+                type="text"
+                id="clientName"
+                name="clientName"
+                class="form-input"
+                placeholder="Adaeze Okafor"
+                autocomplete="name"
+                required
+                aria-describedby="clientNameError"
+              >
+              <span class="field-error caption-4" id="clientNameError"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="clientEmail" class="form-label body-4">Email address</label>
+              <input
+                type="email"
+                id="clientEmail"
+                name="clientEmail"
+                class="form-input"
+                placeholder="adaeze@yourbusiness.com"
+                autocomplete="email"
+                required
+                aria-describedby="clientEmailError"
+              >
+              <span class="field-error caption-4" id="clientEmailError"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="businessName" class="form-label body-4">Business or brand name</label>
+              <input
+                type="text"
+                id="businessName"
+                name="businessName"
+                class="form-input"
+                placeholder="Enugu Fitness Studio"
+                autocomplete="organization"
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="projectType" class="form-label body-4">What do you need built</label>
+              <select id="projectType" name="projectType" class="form-select" required aria-describedby="projectTypeError">
+                <option value="">Select a project type</option>
+                <option value="Local business website">Local business website</option>
+                <option value="Restaurant or hospitality website">Restaurant or hospitality website</option>
+                <option value="Personal or service portfolio">Personal or service portfolio</option>
+                <option value="Web application or commerce tool">Web application or commerce tool</option>
+                <option value="Brand identity and photography">Brand identity and photography</option>
+              </select>
+              <span class="field-error caption-4" id="projectTypeError"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="projectDetails" class="form-label body-4">Project goals and timeline</label>
+              <textarea
+                id="projectDetails"
+                name="projectDetails"
+                class="form-textarea"
+                placeholder="Share the pages you need, your business goals, and your target launch date."
+                required
+                aria-describedby="projectDetailsError"
+              ></textarea>
+              <span class="field-error caption-4" id="projectDetailsError"></span>
+            </div>
+
+            <button type="submit" class="btn-primary button-md" id="quoteSubmitBtn">
+              Request a project quote
+            </button>
+          </form>
+
+          <div class="quote-skeleton" id="quoteSkeleton" aria-hidden="true">
+            <div class="skeleton-bar"></div>
+            <div class="skeleton-bar"></div>
+            <div class="skeleton-bar tall"></div>
+          </div>
+
+          <div class="quote-success" id="quoteSuccess" aria-live="polite">
+            <p class="caption-3 accent-text">Quote brief ready</p>
+            <h3 class="heading-5">Request prepared for Chime Victor</h3>
+            <p class="body-6 muted-text">Your brief passed validation. Send it directly via email or WhatsApp with one tap below.</p>
+            <div class="quote-success-summary" id="quoteSummaryBox"></div>
+            <div class="quote-dispatch-actions">
+              <a href="mailto:chimevictor365@gmail.com" class="btn-primary button-md" id="dispatchEmailLink">Send via email</a>
+              <a href="https://wa.me/2348133876786" target="_blank" rel="noopener noreferrer" class="btn-secondary button-md" id="dispatchWhatsappLink">Send via WhatsApp</a>
+              <button type="button" class="btn-secondary button-md" id="resetQuoteBtn">Edit request</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-shell">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="#hero" class="footer-brand">
+            <img src="20250612_011836.jpg" alt="Vicky's.Net logo" class="footer-brand-logo" width="36" height="36" referrerpolicy="no-referrer">
+            <span class="title-1">Vicky's.Net</span>
+          </a>
+          <p class="body-6 muted-text">
+            Personal portfolio and client studio of Chime Victor Chinagorom, building responsive websites for businesses and brands.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <p class="title-4">Navigation</p>
+          <ul class="footer-list">
+            <li><a href="#hero" class="footer-link caption-2">Home</a></li>
+            <li><a href="#benefits" class="footer-link caption-2">Services</a></li>
+            <li><a href="#process" class="footer-link caption-2">Process</a></li>
+            <li><a href="#projects" class="footer-link caption-2">Projects</a></li>
+            <li><a href="Resume.html" class="footer-link caption-2">Resume</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <p class="title-4">Services</p>
+          <ul class="footer-list">
+            <li><a href="#quote" class="footer-link caption-2" data-prefill-service="Local business website">Web design</a></li>
+            <li><a href="#quote" class="footer-link caption-2" data-prefill-service="Web application or commerce tool">Web development</a></li>
+            <li><a href="#quote" class="footer-link caption-2" data-prefill-service="Brand identity and photography">Photography</a></li>
+            <li><a href="#quote" class="footer-link caption-2" data-prefill-service="Local business website">Product strategy</a></li>
+            <li><a href="#quote" class="footer-link caption-2" data-prefill-service="Brand identity and photography">Branding</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <p class="title-4">Contact</p>
+          <ul class="footer-list">
+            <li><a href="mailto:chimevictor365@gmail.com" class="footer-link caption-2">chimevictor365@gmail.com</a></li>
+            <li><a href="https://wa.me/2348133876786" target="_blank" rel="noopener noreferrer" class="footer-link caption-2">+234 813 387 6786</a></li>
+            <li><a href="https://github.com/Vicky3655" target="_blank" rel="noopener noreferrer" class="footer-link caption-2">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/chime-victor-037948410/" target="_blank" rel="noopener noreferrer" class="footer-link caption-2">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="caption-2 muted-text">&copy; 2026 Vicky's.Net. All rights reserved.</p>
+        <div class="footer-legal-links">
+          <button type="button" class="footer-link caption-2" data-legal-open="privacy">Privacy policy</button>
+          <button type="button" class="footer-link caption-2" data-legal-open="terms">Terms of service</button>
+        </div>
+      </div>
     </div>
-    <p>&copy; 2026 Vicky's.Net. All rights reserved.</p>
-</footer>
-<script>
-   const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        const cards = entry.target.querySelectorAll('.container');
-        
-        if (entry.isIntersecting) {
-            // SCROLLING IN: Add the class
-            cards.forEach((card, index) => {
-                setTimeout(() => {
-                    card.classList.add('reveal');
-                }, index * 100); 
-            });
-        } else {
-            // SCROLLING OUT: Remove the class (Resets the scatter)
-            cards.forEach(card => {
-                card.classList.remove('reveal');
-            });
-        }
-    });
-}, { threshold: 0.1 }); // Trigger as soon as 10% of the section is visible
+  </footer>
 
-observer.observe(document.querySelector('#services'));
+  <!-- Project Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <p class="caption-4 accent-text" id="lightboxMeta"></p>
+          <h3 class="heading-5" id="lightboxTitle"></h3>
+        </div>
+        <button type="button" class="modal-close-btn" id="lightboxClose" aria-label="Close project preview">
+          <svg width="18" height="18" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+            <path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/>
+          </svg>
+        </button>
+      </div>
+      <img src="" alt="" class="modal-media-img" id="lightboxImg" referrerpolicy="no-referrer">
+      <p class="body-3 muted-text" id="lightboxDesc"></p>
+      <div class="project-actions">
+        <a href="https://github.com/Vicky3655" target="_blank" rel="noopener noreferrer" class="btn-primary button-md" id="lightboxVisit">Open live project</a>
+        <a href="#quote" class="btn-secondary button-md" id="lightboxQuoteLink">Request similar build</a>
+      </div>
+    </div>
+  </div>
 
-document.addEventListener("DOMContentLoaded", function() {
-    const observerOptions = {
-        threshold: 0.2
-    };
+  <!-- Legal Information Modal (Privacy Policy & Terms) -->
+  <div class="modal-backdrop" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="legalTitle" aria-hidden="true">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3 class="heading-5" id="legalTitle">Privacy policy</h3>
+        <button type="button" class="modal-close-btn" id="legalClose" aria-label="Close legal dialog">
+          <svg width="18" height="18" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+            <path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/>
+          </svg>
+        </button>
+      </div>
+      <div class="benefit-copy" id="legalBody"></div>
+    </div>
+  </div>
 
-    const contactObserver = new IntersectionObserver((entries) => {
-        entries.forEach((entry, index) => {
-            if (entry.isIntersecting) {
-                // Add a small delay for each card based on its index
-                setTimeout(() => {
-                    entry.target.classList.add('show-card');
-                }, index * 150); 
-                
-                contactObserver.unobserve(entry.target);
-            }
-        });
-    }, observerOptions);
+  <script>
+    (function () {
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    // Target each individual contact item
-    const contactItems = document.querySelectorAll('.contact-item');
-    contactItems.forEach(item => contactObserver.observe(item));
-});
+      /* 1. Mobile Navigation Drawer */
+      const navToggle = document.getElementById('navToggle');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const drawerLinks = document.querySelectorAll('[data-drawer-link]');
 
-/* Hamburger Menu */
-const hamburger = document.getElementById('hamburger');
-const navLinks = document.getElementById('nav-links');
+      function setDrawerOpen(open) {
+        navToggle.setAttribute('aria-expanded', String(open));
+        navToggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+        mobileDrawer.setAttribute('aria-hidden', String(!open));
+        mobileDrawer.classList.toggle('is-open', open);
+        document.body.style.overflow = open ? 'hidden' : '';
+      }
 
-hamburger.addEventListener('click', () => {
-    const isOpen = navLinks.classList.toggle('open');
-    hamburger.classList.toggle('active');
-    hamburger.setAttribute('aria-expanded', isOpen);
-});
+      navToggle.addEventListener('click', () => {
+        const isOpen = navToggle.getAttribute('aria-expanded') === 'true';
+        setDrawerOpen(!isOpen);
+      });
 
-function closeMenu() {
-    navLinks.classList.remove('open');
-    hamburger.classList.remove('active');
-    hamburger.setAttribute('aria-expanded', false);
-}
+      drawerLinks.forEach((link) => {
+        link.addEventListener('click', () => setDrawerOpen(false));
+      });
 
-document.addEventListener("DOMContentLoaded", function() {
-    const observerOptions = {
-        threshold: 0.15 // Trigger when 15% of the element is visible
-    };
+      /* 2. Active Nav Section Indicator */
+      const navSectionLinks = document.querySelectorAll('[data-nav-section]');
+      const trackedSections = ['benefits', 'process', 'projects']
+        .map((id) => document.getElementById(id))
+        .filter(Boolean);
 
-    const scrollObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                // Add the animation class
-                entry.target.classList.add('show-me');
-                // Once it animates, stop watching it (cleaner performance)
-                scrollObserver.unobserve(entry.target);
-            }
-        });
-    }, observerOptions);
-
-    // Target all your specific elements
-    const targets = document.querySelectorAll('.about-image, .about-content h2, .about-content p, .info-row, .stats, .about-content button');
-    
-    targets.forEach(target => {
-        scrollObserver.observe(target);
-    });
-
-    // ── About image slideshow — "Fly In" PowerPoint-style transition ──
-    // Each new slide flies in from an alternating direction (left/right/bottom)
-    // while the outgoing slide flies out the opposite way, with a slight
-    // rotation + scale for that classic presentation-software feel.
-    // Skips any image that failed to load (404), so it never gets stuck.
-    function initAboutSlideshow() {
-        const allSlides = Array.from(document.querySelectorAll('#aboutSlideshow .slide'));
-        if (allSlides.length === 0) return;
-
-        // Directions to cycle through for each incoming slide
-        const directions = ['fly-left', 'fly-right', 'fly-bottom'];
-        let dirIndex = 0;
-
-        let currentSlide = allSlides.findIndex(s => s.classList.contains('active'));
-        if (currentSlide === -1) currentSlide = 0;
-
-        // One-time check, given a beat for onerror to have fired on any
-        // broken images: if fewer than 2 photos loaded, the loop below
-        // will correctly do nothing forever — say so out loud instead
-        // of just sitting there looking broken with no explanation.
-        setTimeout(() => {
-            const loaded = allSlides.filter(s => !s.classList.contains('img-error'));
-            if (loaded.length <= 1) {
-                console.warn(
-                    'About slideshow: only ' + loaded.length + ' of ' + allSlides.length +
-                    ' photo(s) loaded successfully, so there\u2019s nothing to cycle to — ' +
-                    'it will stay on a single image until at least 2 photos load.'
-                );
-            }
-        }, 1000);
-
-        setInterval(() => {
-            const usable = allSlides.filter(s => !s.classList.contains('img-error'));
-            if (usable.length <= 1) return; // nothing to cycle to
-
-            const cur = allSlides[currentSlide];
-
-            // Find the next valid (non-broken) slide
-            let next = currentSlide;
-            for (let i = 0; i < allSlides.length; i++) {
-                next = (next + 1) % allSlides.length;
-                if (!allSlides[next].classList.contains('img-error')) break;
-            }
-            const incoming = allSlides[next];
-
-            // Pick the fly-in direction for this transition
-            const dir = directions[dirIndex % directions.length];
-            dirIndex++;
-
-            // 1. Outgoing slide flies out (same direction as incoming flies in,
-            //    so it feels like one slide pushes the next one through)
-            cur.classList.add('exit-' + dir);
-
-            // 2. Prep incoming slide just off-screen in that direction
-            incoming.classList.add('enter-' + dir);
-            incoming.classList.add('active');
-
-            // 3. Next frame — trigger the fly-in by removing the "enter" offset
-            requestAnimationFrame(() => {
-                requestAnimationFrame(() => {
-                    incoming.classList.remove('enter-' + dir);
+      if (trackedSections.length > 0 && 'IntersectionObserver' in window) {
+        const navObs = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                const activeId = entry.target.id;
+                navSectionLinks.forEach((link) => {
+                  if (link.getAttribute('data-nav-section') === activeId) {
+                    link.setAttribute('aria-current', 'true');
+                  } else {
+                    link.removeAttribute('aria-current');
+                  }
                 });
+              }
             });
+          },
+          { rootMargin: '-35% 0px -50% 0px', threshold: 0.01 }
+        );
+        trackedSections.forEach((sec) => navObs.observe(sec));
+      }
 
-            // 4. Cleanup outgoing slide after its exit animation finishes
-            setTimeout(() => {
-                cur.classList.remove('active');
-                cur.classList.remove('exit-' + dir);
-            }, 700);
+      /* 3. Hero Portrait as Pleated Fabric Curtain (3s Switch + Cursor Ripple + Drag Gather) */
+      const portraitFrame = document.getElementById('portraitFrame');
+      const photoCurtainStage = document.getElementById('photoCurtainStage');
+      const sourceImgs = Array.from(document.querySelectorAll('.hero-portrait-img'));
+      const FOLD_COUNT = 12;
+      const SWITCH_INTERVAL_MS = 3000;
+      const brokenSet = new Set();
+      let activePortraitIdx = 0;
+      let isDragging = false;
+      let dragStartX = 0;
+      let dragPull = 0; // -1 (gathered left) to +1 (gathered right)
+      let hoverNormX = null; // 0..1 across frame
+      let switchTimer = null;
+      const foldNodes = [];
 
-            currentSlide = next;
-        }, 4000); // 4000ms = 4 seconds between transitions
-    }
-    initAboutSlideshow();
-});
+      function getHealthyIndices() {
+        return sourceImgs
+          .map((_, idx) => (brokenSet.has(idx) ? -1 : idx))
+          .filter((idx) => idx !== -1);
+      }
 
-</script>
+      function buildPhotoCurtain() {
+        if (!portraitFrame || !photoCurtainStage || sourceImgs.length === 0) return;
+        photoCurtainStage.innerHTML = '';
+        foldNodes.length = 0;
+
+        for (let i = 0; i < FOLD_COUNT; i++) {
+          const fold = document.createElement('div');
+          fold.className = 'curtain-fold';
+
+          sourceImgs.forEach((srcImg, pIdx) => {
+            const img = document.createElement('img');
+            img.src = srcImg.getAttribute('src');
+            img.alt = '';
+            img.draggable = false;
+            img.setAttribute('referrerpolicy', 'no-referrer');
+            img.className = 'curtain-fold-img' + (pIdx === activePortraitIdx ? ' is-active' : '');
+            img.dataset.portrait = String(pIdx);
+            img.style.width = FOLD_COUNT * 100 + '%';
+            img.style.left = -i * 100 + '%';
+            img.style.transitionDelay = reducedMotion ? '0ms' : i * 28 + 'ms';
+
+            if (i === 0) {
+              img.addEventListener('error', () => {
+                brokenSet.add(pIdx);
+                const healthy = getHealthyIndices();
+                if (healthy.length === 0) {
+                  stopSwitchLoop();
+                  portraitFrame.classList.add('has-error');
+                  return;
+                }
+                if (pIdx === activePortraitIdx) {
+                  switchToPortrait(healthy[0]);
+                }
+                if (healthy.length < 2) {
+                  stopSwitchLoop();
+                }
+              });
+            }
+
+            fold.appendChild(img);
+          });
+
+          photoCurtainStage.appendChild(fold);
+          foldNodes.push(fold);
+        }
+
+        portraitFrame.classList.add('has-folds');
+        renderCurtainFolds();
+      }
+
+      function renderCurtainFolds() {
+        if (!foldNodes.length) return;
+        if (reducedMotion) {
+          if (photoCurtainStage) photoCurtainStage.style.transform = 'none';
+          foldNodes.forEach((fold) => {
+            fold.style.transform = 'none';
+          });
+          return;
+        }
+
+        const pullAbs = Math.abs(dragPull);
+        if (photoCurtainStage) {
+          // Subtle gather compression & anchor shift when dragged like a real hanging curtain
+          const scaleX = 1 - pullAbs * 0.22;
+          const shiftX = dragPull * 11;
+          photoCurtainStage.style.transformOrigin = dragPull >= 0 ? 'right center' : 'left center';
+          photoCurtainStage.style.transform =
+            'translateX(' + shiftX.toFixed(2) + '%) scaleX(' + scaleX.toFixed(3) + ')';
+        }
+
+        foldNodes.forEach((fold, i) => {
+          const normPos = (i + 0.5) / FOLD_COUNT;
+          const isEven = i % 2 === 0;
+          // Base pleated curtain contour (scalloped hem wave + alternating 3D fold)
+          const baseTilt = isEven ? 7 : -7;
+          const baseDip = Math.sin(normPos * Math.PI * 3) * 3.5 + (isEven ? 2 : -1.5);
+          const baseScaleY = 1 - Math.abs(Math.sin(normPos * Math.PI * 2)) * 0.012;
+
+          let hoverTilt = 0;
+          let hoverDip = 0;
+          let hoverScale = 1;
+
+          if (hoverNormX !== null) {
+            const dist = normPos - hoverNormX;
+            const influence = Math.exp(-(dist * dist) / 0.045);
+            hoverTilt = dist * 38 * influence;
+            hoverDip = -7 * influence;
+            hoverScale = 1 + 0.025 * influence;
+          }
+
+          const dragTilt = dragPull * (isEven ? 16 : -16) * (0.4 + 0.6 * normPos);
+          const dragDip = pullAbs * Math.sin(normPos * Math.PI * 4) * 5;
+
+          const totalTilt = baseTilt + hoverTilt + dragTilt;
+          const totalDip = baseDip + hoverDip + dragDip;
+          const totalScaleY = baseScaleY * hoverScale;
+
+          fold.style.transform =
+            'translateY(' +
+            totalDip.toFixed(2) +
+            'px) rotateY(' +
+            totalTilt.toFixed(2) +
+            'deg) scaleY(' +
+            totalScaleY.toFixed(3) +
+            ')';
+        });
+      }
+
+      function switchToPortrait(nextIdx) {
+        if (nextIdx === activePortraitIdx || brokenSet.has(nextIdx)) return;
+        activePortraitIdx = nextIdx;
+        if (!photoCurtainStage) return;
+        photoCurtainStage.querySelectorAll('.curtain-fold-img').forEach((img) => {
+          img.classList.toggle('is-active', Number(img.dataset.portrait) === nextIdx);
+        });
+      }
+
+      function stopSwitchLoop() {
+        if (switchTimer !== null) {
+          window.clearInterval(switchTimer);
+          switchTimer = null;
+        }
+      }
+
+      function startSwitchLoop() {
+        stopSwitchLoop();
+        if (reducedMotion || document.hidden) return;
+        const healthy = getHealthyIndices();
+        if (healthy.length < 2) return;
+
+        switchTimer = window.setInterval(() => {
+          if (isDragging) return;
+          const available = getHealthyIndices();
+          if (available.length < 2) {
+            stopSwitchLoop();
+            return;
+          }
+          const pos = available.indexOf(activePortraitIdx);
+          const nextIdx = available[(pos + 1) % available.length];
+          switchToPortrait(nextIdx);
+        }, SWITCH_INTERVAL_MS);
+      }
+
+      if (portraitFrame) {
+        buildPhotoCurtain();
+        startSwitchLoop();
+
+        portraitFrame.addEventListener('pointerenter', (e) => {
+          if (e.pointerType === 'touch') return;
+          const rect = portraitFrame.getBoundingClientRect();
+          if (rect.width) {
+            hoverNormX = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+            renderCurtainFolds();
+          }
+        });
+
+        portraitFrame.addEventListener('pointerdown', (e) => {
+          if (portraitFrame.classList.contains('has-error')) return;
+          isDragging = true;
+          dragStartX = e.clientX;
+          portraitFrame.classList.add('is-dragging');
+          portraitFrame.setPointerCapture(e.pointerId);
+        });
+
+        portraitFrame.addEventListener('pointermove', (e) => {
+          const rect = portraitFrame.getBoundingClientRect();
+          if (rect.width) {
+            hoverNormX = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+          }
+          if (isDragging && rect.width) {
+            const delta = (e.clientX - dragStartX) / (rect.width * 0.65);
+            dragPull = Math.max(-1, Math.min(1, delta));
+          }
+          renderCurtainFolds();
+        });
+
+        function releaseCurtain(e) {
+          if (!isDragging) return;
+          isDragging = false;
+          portraitFrame.classList.remove('is-dragging');
+          if (e && portraitFrame.hasPointerCapture(e.pointerId)) {
+            portraitFrame.releasePointerCapture(e.pointerId);
+          }
+          dragPull = 0;
+          renderCurtainFolds();
+        }
+
+        portraitFrame.addEventListener('pointerup', releaseCurtain);
+        portraitFrame.addEventListener('pointercancel', releaseCurtain);
+
+        portraitFrame.addEventListener('pointerleave', () => {
+          if (!isDragging) {
+            hoverNormX = null;
+            dragPull = 0;
+            renderCurtainFolds();
+          }
+        });
+
+        portraitFrame.addEventListener('keydown', (e) => {
+          let handled = true;
+          if (e.key === 'ArrowLeft') {
+            dragPull = Math.max(-1, dragPull - 0.35);
+          } else if (e.key === 'ArrowRight') {
+            dragPull = Math.min(1, dragPull + 0.35);
+          } else if (e.key === 'Enter' || e.key === ' ') {
+            const healthy = getHealthyIndices();
+            if (healthy.length >= 2) {
+              const pos = healthy.indexOf(activePortraitIdx);
+              switchToPortrait(healthy[(pos + 1) % healthy.length]);
+            }
+          } else {
+            handled = false;
+          }
+          if (handled) {
+            e.preventDefault();
+            renderCurtainFolds();
+            window.setTimeout(() => {
+              if (!isDragging) {
+                dragPull = 0;
+                renderCurtainFolds();
+              }
+            }, 600);
+          }
+        });
+      }
+
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) {
+          stopSwitchLoop();
+        } else {
+          startSwitchLoop();
+        }
+      });
+
+      document.querySelectorAll('.project-thumb-img').forEach((img) => {
+        img.addEventListener('error', () => {
+          const btn = img.closest('.project-thumb-btn');
+          if (btn) btn.classList.add('has-error');
+          img.style.display = 'none';
+        });
+      });
+
+      /* 4. One-Time Section Scroll Reveals (B7) */
+      const revealSections = document.querySelectorAll('.reveal-section');
+      if (reducedMotion || !('IntersectionObserver' in window)) {
+        revealSections.forEach((el) => el.classList.add('is-visible'));
+      } else {
+        const revealObs = new IntersectionObserver(
+          (entries, observer) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12 }
+        );
+        revealSections.forEach((el) => revealObs.observe(el));
+      }
+
+      /* 5. Mandatory Tagline Word-by-Word Reveal (B11) */
+      const taglineEl = document.getElementById('taglineText');
+      if (taglineEl) {
+        const rawLines = taglineEl.innerHTML.split(/<br\s*\/?>/i);
+        taglineEl.innerHTML = rawLines
+          .map((line) => {
+            const words = line.trim().split(/\s+/).filter(Boolean);
+            return words
+              .map((w) => `<span class="tagline-word">${w}</span>`)
+              .join(' ');
+          })
+          .join('<br>');
+
+        const wordEls = Array.from(taglineEl.querySelectorAll('.tagline-word'));
+        if (reducedMotion) {
+          wordEls.forEach((w) => w.classList.add('is-lit'));
+        } else {
+          let rafId = null;
+          let sectionInView = false;
+
+          function updateTaglineWords() {
+            rafId = null;
+            const rect = taglineEl.getBoundingClientRect();
+            const vh = window.innerHeight || document.documentElement.clientHeight;
+            const start = vh * 0.88;
+            const end = vh * 0.34;
+            const progress = Math.min(1, Math.max(0, (start - rect.top) / (start - end)));
+            const activeCount = Math.round(progress * wordEls.length);
+
+            wordEls.forEach((word, index) => {
+              if (index < activeCount) {
+                word.classList.add('is-lit');
+              } else {
+                word.classList.remove('is-lit');
+              }
+            });
+          }
+
+          function scheduleTaglineUpdate() {
+            if (!sectionInView || rafId !== null) return;
+            rafId = window.requestAnimationFrame(updateTaglineWords);
+          }
+
+          if ('IntersectionObserver' in window) {
+            const taglineObs = new IntersectionObserver(
+              (entries) => {
+                entries.forEach((entry) => {
+                  sectionInView = entry.isIntersecting;
+                  if (sectionInView) {
+                    scheduleTaglineUpdate();
+                  }
+                });
+              },
+              { threshold: 0.05 }
+            );
+            taglineObs.observe(taglineEl);
+          } else {
+            sectionInView = true;
+          }
+
+          window.addEventListener('scroll', scheduleTaglineUpdate, { passive: true });
+          window.addEventListener('resize', scheduleTaglineUpdate, { passive: true });
+          updateTaglineWords();
+        }
+      }
+
+      /* 6. Project Filtering */
+      const filterBtns = Array.from(document.querySelectorAll('[data-filter]'));
+      const projectCards = Array.from(document.querySelectorAll('.project-card'));
+      const projectsEmpty = document.getElementById('projectsEmpty');
+      const resetFilterBtn = document.getElementById('resetFilterBtn');
+
+      function applyProjectFilter(category) {
+        let visibleCount = 0;
+        projectCards.forEach((card) => {
+          const match = category === 'all' || card.getAttribute('data-category') === category;
+          card.classList.toggle('is-hidden', !match);
+          if (match) visibleCount++;
+        });
+        projectsEmpty.classList.toggle('is-visible', visibleCount === 0);
+        filterBtns.forEach((btn) => {
+          btn.setAttribute('aria-pressed', String(btn.getAttribute('data-filter') === category));
+        });
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          applyProjectFilter(btn.getAttribute('data-filter'));
+        });
+      });
+
+      if (resetFilterBtn) {
+        resetFilterBtn.addEventListener('click', () => applyProjectFilter('all'));
+      }
+
+      /* 7. Project Lightbox & Legal Modals */
+      const lightboxModal = document.getElementById('lightboxModal');
+      const lightboxTitle = document.getElementById('lightboxTitle');
+      const lightboxMeta = document.getElementById('lightboxMeta');
+      const lightboxDesc = document.getElementById('lightboxDesc');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxVisit = document.getElementById('lightboxVisit');
+      const lightboxClose = document.getElementById('lightboxClose');
+      const lightboxQuoteLink = document.getElementById('lightboxQuoteLink');
+
+      const legalModal = document.getElementById('legalModal');
+      const legalTitle = document.getElementById('legalTitle');
+      const legalBody = document.getElementById('legalBody');
+      const legalClose = document.getElementById('legalClose');
+
+      let lastFocused = null;
+
+      function openModal(modal, focusTarget) {
+        lastFocused = document.activeElement;
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        if (focusTarget) focusTarget.focus();
+      }
+
+      function closeModal(modal) {
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+        if (lastFocused && typeof lastFocused.focus === 'function') {
+          lastFocused.focus();
+        }
+      }
+
+      document.querySelectorAll('[data-lightbox-title]').forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+          lightboxTitle.textContent = trigger.getAttribute('data-lightbox-title') || '';
+          lightboxMeta.textContent = trigger.getAttribute('data-lightbox-meta') || '';
+          lightboxDesc.textContent = trigger.getAttribute('data-lightbox-desc') || '';
+          lightboxImg.src = trigger.getAttribute('data-lightbox-img') || '';
+          lightboxImg.alt = trigger.getAttribute('data-lightbox-title') || 'Project preview';
+          lightboxVisit.href = trigger.getAttribute('data-lightbox-url') || '#projects';
+          openModal(lightboxModal, lightboxClose);
+        });
+      });
+
+      lightboxClose.addEventListener('click', () => closeModal(lightboxModal));
+      lightboxQuoteLink.addEventListener('click', () => closeModal(lightboxModal));
+      lightboxModal.addEventListener('click', (e) => {
+        if (e.target === lightboxModal) closeModal(lightboxModal);
+      });
+
+      const legalDocs = {
+        privacy: {
+          title: 'Privacy policy',
+          paragraphs: [
+            'Information you enter into the quote request form is used solely in your browser to compose an email or WhatsApp message addressed to Chime Victor Chinagorom.',
+            'This static portfolio site uses Google Analytics to measure aggregate page visits. No form entries are stored in an external database.',
+            'For data questions or removal requests, write directly to chimevictor365@gmail.com.'
+          ]
+        },
+        terms: {
+          title: 'Terms of service',
+          paragraphs: [
+            'Project quotes provided through Vicky\'s.Net are initial estimates based on your submitted requirements and become binding only after mutual written scope approval.',
+            'All website previews, code deliverables, and photography schedules are agreed per milestone prior to launch.',
+            'Featured project screenshots represent work completed or in progress by Chime Victor Chinagorom and partner teams.'
+          ]
+        }
+      };
+
+      document.querySelectorAll('[data-legal-open]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const docKey = btn.getAttribute('data-legal-open');
+          const doc = legalDocs[docKey];
+          if (!doc) return;
+          legalTitle.textContent = doc.title;
+          legalBody.innerHTML = doc.paragraphs
+            .map((p) => `<p class="body-3 muted-text">${p}</p>`)
+            .join('');
+          openModal(legalModal, legalClose);
+        });
+      });
+
+      legalClose.addEventListener('click', () => closeModal(legalModal));
+      legalModal.addEventListener('click', (e) => {
+        if (e.target === legalModal) closeModal(legalModal);
+      });
+
+      window.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          if (lightboxModal.classList.contains('is-open')) closeModal(lightboxModal);
+          if (legalModal.classList.contains('is-open')) closeModal(legalModal);
+          if (mobileDrawer.classList.contains('is-open')) setDrawerOpen(false);
+        }
+      });
+
+      /* 8. Footer Service Prefill & Hero CTA Focus */
+      const projectTypeSelect = document.getElementById('projectType');
+      const clientNameInput = document.getElementById('clientName');
+      const heroPrimaryCta = document.getElementById('heroPrimaryCta');
+
+      if (heroPrimaryCta && clientNameInput) {
+        heroPrimaryCta.addEventListener('click', () => {
+          window.setTimeout(() => clientNameInput.focus({ preventScroll: true }), 450);
+        });
+      }
+
+      document.querySelectorAll('[data-prefill-service]').forEach((link) => {
+        link.addEventListener('click', () => {
+          const val = link.getAttribute('data-prefill-service');
+          if (projectTypeSelect && val) {
+            projectTypeSelect.value = val;
+          }
+        });
+      });
+
+      /* 9. Quote Form Client-Side Validation & Dispatch */
+      const quoteForm = document.getElementById('quoteForm');
+      const quoteSkeleton = document.getElementById('quoteSkeleton');
+      const quoteSuccess = document.getElementById('quoteSuccess');
+      const quoteSummaryBox = document.getElementById('quoteSummaryBox');
+      const formBanner = document.getElementById('formBanner');
+      const formBannerText = document.getElementById('formBannerText');
+      const dispatchEmailLink = document.getElementById('dispatchEmailLink');
+      const dispatchWhatsappLink = document.getElementById('dispatchWhatsappLink');
+      const resetQuoteBtn = document.getElementById('resetQuoteBtn');
+
+      const fields = {
+        clientName: {
+          el: document.getElementById('clientName'),
+          err: document.getElementById('clientNameError'),
+          validate: (v) => (v.trim().length >= 2 ? '' : 'Enter your name so we know who to address.')
+        },
+        clientEmail: {
+          el: document.getElementById('clientEmail'),
+          err: document.getElementById('clientEmailError'),
+          validate: (v) => (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) ? '' : 'Enter a valid email address such as name@company.com.')
+        },
+        projectType: {
+          el: document.getElementById('projectType'),
+          err: document.getElementById('projectTypeError'),
+          validate: (v) => (v.trim() !== '' ? '' : 'Choose the project type that best matches your request.')
+        },
+        projectDetails: {
+          el: document.getElementById('projectDetails'),
+          err: document.getElementById('projectDetailsError'),
+          validate: (v) => (v.trim().length >= 15 ? '' : 'Share at least 15 characters describing your pages, goals, or timeline.')
+        }
+      };
+
+      function showFieldError(fieldObj, message) {
+        const hasError = Boolean(message);
+        fieldObj.el.setAttribute('aria-invalid', String(hasError));
+        fieldObj.err.textContent = message;
+        fieldObj.err.classList.toggle('is-visible', hasError);
+        return !hasError;
+      }
+
+      Object.values(fields).forEach((fieldObj) => {
+        fieldObj.el.addEventListener('blur', () => {
+          showFieldError(fieldObj, fieldObj.validate(fieldObj.el.value));
+        });
+        fieldObj.el.addEventListener('input', () => {
+          if (fieldObj.el.getAttribute('aria-invalid') === 'true') {
+            showFieldError(fieldObj, fieldObj.validate(fieldObj.el.value));
+          }
+        });
+      });
+
+      quoteForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        let allValid = true;
+        let firstInvalid = null;
+
+        Object.values(fields).forEach((fieldObj) => {
+          const ok = showFieldError(fieldObj, fieldObj.validate(fieldObj.el.value));
+          if (!ok) {
+            allValid = false;
+            if (!firstInvalid) firstInvalid = fieldObj.el;
+          }
+        });
+
+        if (!allValid) {
+          formBanner.classList.add('is-error');
+          formBannerText.textContent = 'Check the highlighted fields below before continuing.';
+          if (firstInvalid) firstInvalid.focus();
+          return;
+        }
+
+        formBanner.classList.remove('is-error');
+        formBannerText.textContent = '';
+
+        const name = fields.clientName.el.value.trim();
+        const email = fields.clientEmail.el.value.trim();
+        const business = document.getElementById('businessName').value.trim() || 'Not specified';
+        const type = fields.projectType.el.value.trim();
+        const details = fields.projectDetails.el.value.trim();
+
+        const messageBody =
+          'Project Quote Request via Vicky\'s.Net\n' +
+          'Name: ' + name + '\n' +
+          'Email: ' + email + '\n' +
+          'Business: ' + business + '\n' +
+          'Project Type: ' + type + '\n' +
+          'Details: ' + details;
+
+        dispatchEmailLink.href =
+          'mailto:chimevictor365@gmail.com?subject=' +
+          encodeURIComponent('Project Quote Request: ' + type) +
+          '&body=' +
+          encodeURIComponent(messageBody);
+
+        dispatchWhatsappLink.href =
+          'https://wa.me/2348133876786?text=' + encodeURIComponent(messageBody);
+
+        quoteSummaryBox.innerHTML =
+          '<p class="caption-3 accent-text">' + escapeHtml(type) + '</p>' +
+          '<p class="body-4">' + escapeHtml(name) + ' · ' + escapeHtml(business) + '</p>' +
+          '<p class="caption-2 muted-text">' + escapeHtml(email) + '</p>' +
+          '<p class="body-6 warm-text">' + escapeHtml(details) + '</p>';
+
+        quoteForm.style.display = 'none';
+        quoteSkeleton.classList.add('is-visible');
+
+        window.setTimeout(() => {
+          quoteSkeleton.classList.remove('is-visible');
+          quoteSuccess.classList.add('is-visible');
+        }, reducedMotion ? 100 : 450);
+      });
+
+      resetQuoteBtn.addEventListener('click', () => {
+        quoteSuccess.classList.remove('is-visible');
+        quoteForm.style.display = 'flex';
+        fields.clientName.el.focus();
+      });
+
+      function escapeHtml(str) {
+        return str
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+    })();
+  </script>
 </body>
 </html>
