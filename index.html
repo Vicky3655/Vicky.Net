@@ -13,7 +13,7 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="Vicky2.css">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-4FSZMPRPCL"></script>
   <script>
@@ -21,6 +21,7 @@
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-4FSZMPRPCL');
+    document.documentElement.classList.add('js-motion');
   </script>
 </head>
 <body>
@@ -81,7 +82,7 @@
       <div class="container-shell hero-grid">
         <div class="hero-copy-col">
           <p class="caption-3 accent-text">Web design and frontend development</p>
-          <h1 class="heading-1 hero-gradient-text hero-copy-measure">
+          <h1 class="heading-1 hero-gradient-text hero-copy-measure" data-scramble-heading aria-label="Websites built for local businesses ready to grow">
             Websites built for local<br>businesses ready to grow
           </h1>
           <p class="body-3 warm-text hero-copy-measure">
@@ -103,13 +104,8 @@
           </div>
         </div>
 
-        <aside class="hero-visual-card" aria-label="Interactive pleated portrait curtain">
-          <div
-            class="hero-portrait-frame"
-            id="portraitFrame"
-            tabindex="0"
-            aria-label="Interactive pleated portrait curtain. Move cursor or drag horizontally to ripple and gather the curtain folds."
-          >
+        <aside class="hero-visual-card" aria-label="Developer portrait showcase">
+          <div class="hero-portrait-frame" id="portraitFrame">
             <img
               src="IMG_7215.jpg"
               alt="Portrait of web developer and designer Chime Victor Chinagorom"
@@ -126,16 +122,10 @@
               draggable="false"
               referrerpolicy="no-referrer"
             >
-            <div class="photo-curtain-stage" id="photoCurtainStage" aria-hidden="true"></div>
+            <div class="portrait-pixel-grid" id="portraitPixelGrid" aria-hidden="true"></div>
             <div class="hero-portrait-fallback">
               <span class="title-3">Chime Victor Chinagorom</span>
               <span class="caption-2">Web Developer and Designer</span>
-            </div>
-          </div>
-          <div class="hero-visual-meta">
-            <div>
-              <p class="body-4">Chime Victor Chinagorom</p>
-              <p class="caption-2 muted-text">Frontend Developer · Enugu</p>
             </div>
           </div>
         </aside>
@@ -147,7 +137,7 @@
       <div class="container-shell">
         <div class="section-header">
           <p class="caption-3 accent-text">Services and outcomes</p>
-          <h2 class="heading-2">Built to solve what holds local brand websites back</h2>
+          <h2 class="heading-2" data-scramble-heading aria-label="Built to solve what holds local brand websites back">Built to solve what holds local brand websites back</h2>
           <p class="body-3 muted-text">Clear structure, reliable frontend code, and consistent visuals tailored to how your customers browse and buy.</p>
         </div>
 
@@ -233,7 +223,7 @@
       <div class="container-shell">
         <div class="tagline-wrap" id="taglineSection">
           <p class="caption-3 accent-text">Why clarity wins</p>
-          <h2 class="heading-2 tagline-text" id="taglineText">
+          <h2 class="heading-2 tagline-text" id="taglineText" data-scramble-heading aria-label="Your website should earn trust before a customer ever calls.">
             Your website should earn trust<br>before a customer ever calls.
           </h2>
         </div>
@@ -245,7 +235,7 @@
       <div class="container-shell">
         <div class="section-header">
           <p class="caption-3 accent-text">How it works</p>
-          <h2 class="heading-2">From initial brief to a live business website in three steps</h2>
+          <h2 class="heading-2" data-scramble-heading aria-label="From initial brief to a live business website in three steps">From initial brief to a live business website in three steps</h2>
           <p class="body-3 muted-text">A straightforward working rhythm with clear milestones and zero technical guesswork.</p>
         </div>
 
@@ -277,7 +267,7 @@
         <div class="projects-header-row">
           <div class="section-header">
             <p class="caption-3 accent-text">Selected work</p>
-            <h2 class="heading-2">Recent websites and prototypes built for real teams</h2>
+            <h2 class="heading-2" data-scramble-heading aria-label="Recent websites and prototypes built for real teams">Recent websites and prototypes built for real teams</h2>
             <p class="body-3 muted-text">Inspect live previews or open any project directly to review responsive layout and flow.</p>
           </div>
 
@@ -559,7 +549,7 @@
         <div class="risk-reversal-stack">
           <div class="section-header">
             <p class="caption-3 accent-text">Request a quote</p>
-            <h2 class="heading-2">Tell me what your business needs online</h2>
+            <h2 class="heading-2" data-scramble-heading aria-label="Tell me what your business needs online">Tell me what your business needs online</h2>
             <p class="body-3 muted-text">Share a few details about your goals and get a practical project estimate before committing to a build.</p>
           </div>
 
@@ -713,7 +703,7 @@
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer reveal-section">
     <div class="container-shell">
       <div class="footer-grid">
         <div class="footer-col">
@@ -860,142 +850,113 @@
         trackedSections.forEach((sec) => navObs.observe(sec));
       }
 
-      /* 3. Hero Portrait as Pleated Fabric Curtain (3s Switch + Cursor Ripple + Drag Gather) */
+      /* 3. Hero Portrait Fade-In + Crisp Pixel-Block Grid Dissolve (3s Loop) */
       const portraitFrame = document.getElementById('portraitFrame');
-      const photoCurtainStage = document.getElementById('photoCurtainStage');
-      const sourceImgs = Array.from(document.querySelectorAll('.hero-portrait-img'));
-      const FOLD_COUNT = 12;
+      const portraitPixelGrid = document.getElementById('portraitPixelGrid');
+      const portraitImgs = Array.from(document.querySelectorAll('.hero-portrait-img'));
+      const PIXEL_COLS = 8;
+      const PIXEL_ROWS = 10;
       const SWITCH_INTERVAL_MS = 3000;
       const brokenSet = new Set();
       let activePortraitIdx = 0;
-      let isDragging = false;
-      let dragStartX = 0;
-      let dragPull = 0; // -1 (gathered left) to +1 (gathered right)
-      let hoverNormX = null; // 0..1 across frame
       let switchTimer = null;
-      const foldNodes = [];
+      const pixelCells = [];
+      const fallbackPalette = ['#1f1d14', '#292416', '#332c19', '#17160f'];
+
+      const sampleCanvas = document.createElement('canvas');
+      sampleCanvas.width = PIXEL_COLS;
+      sampleCanvas.height = PIXEL_ROWS;
+      const sampleCtx = sampleCanvas.getContext('2d', { willReadFrequently: true });
 
       function getHealthyIndices() {
-        return sourceImgs
+        return portraitImgs
           .map((_, idx) => (brokenSet.has(idx) ? -1 : idx))
           .filter((idx) => idx !== -1);
       }
 
-      function buildPhotoCurtain() {
-        if (!portraitFrame || !photoCurtainStage || sourceImgs.length === 0) return;
-        photoCurtainStage.innerHTML = '';
-        foldNodes.length = 0;
+      function buildPixelGrid() {
+        if (!portraitPixelGrid) return;
+        portraitPixelGrid.innerHTML = '';
+        pixelCells.length = 0;
 
-        for (let i = 0; i < FOLD_COUNT; i++) {
-          const fold = document.createElement('div');
-          fold.className = 'curtain-fold';
-
-          sourceImgs.forEach((srcImg, pIdx) => {
-            const img = document.createElement('img');
-            img.src = srcImg.getAttribute('src');
-            img.alt = '';
-            img.draggable = false;
-            img.setAttribute('referrerpolicy', 'no-referrer');
-            img.className = 'curtain-fold-img' + (pIdx === activePortraitIdx ? ' is-active' : '');
-            img.dataset.portrait = String(pIdx);
-            img.style.width = FOLD_COUNT * 100 + '%';
-            img.style.left = -i * 100 + '%';
-            img.style.transitionDelay = reducedMotion ? '0ms' : i * 28 + 'ms';
-
-            if (i === 0) {
-              img.addEventListener('error', () => {
-                brokenSet.add(pIdx);
-                const healthy = getHealthyIndices();
-                if (healthy.length === 0) {
-                  stopSwitchLoop();
-                  portraitFrame.classList.add('has-error');
-                  return;
-                }
-                if (pIdx === activePortraitIdx) {
-                  switchToPortrait(healthy[0]);
-                }
-                if (healthy.length < 2) {
-                  stopSwitchLoop();
-                }
-              });
-            }
-
-            fold.appendChild(img);
-          });
-
-          photoCurtainStage.appendChild(fold);
-          foldNodes.push(fold);
+        for (let r = 0; r < PIXEL_ROWS; r++) {
+          for (let c = 0; c < PIXEL_COLS; c++) {
+            const cell = document.createElement('span');
+            cell.className = 'portrait-pixel-cell';
+            cell.dataset.row = String(r);
+            cell.dataset.col = String(c);
+            portraitPixelGrid.appendChild(cell);
+            pixelCells.push(cell);
+          }
         }
-
-        portraitFrame.classList.add('has-folds');
-        renderCurtainFolds();
       }
 
-      function renderCurtainFolds() {
-        if (!foldNodes.length) return;
-        if (reducedMotion) {
-          if (photoCurtainStage) photoCurtainStage.style.transform = 'none';
-          foldNodes.forEach((fold) => {
-            fold.style.transform = 'none';
-          });
-          return;
-        }
+      function samplePortraitBlocks(imgEl) {
+        if (!sampleCtx || !imgEl || !imgEl.complete || !imgEl.naturalWidth) return null;
+        try {
+          const nw = imgEl.naturalWidth;
+          const nh = imgEl.naturalHeight;
+          const targetRatio = PIXEL_COLS / PIXEL_ROWS;
+          const imgRatio = nw / nh;
+          let sx = 0;
+          let sy = 0;
+          let sw = nw;
+          let sh = nh;
 
-        const pullAbs = Math.abs(dragPull);
-        if (photoCurtainStage) {
-          // Subtle gather compression & anchor shift when dragged like a real hanging curtain
-          const scaleX = 1 - pullAbs * 0.22;
-          const shiftX = dragPull * 11;
-          photoCurtainStage.style.transformOrigin = dragPull >= 0 ? 'right center' : 'left center';
-          photoCurtainStage.style.transform =
-            'translateX(' + shiftX.toFixed(2) + '%) scaleX(' + scaleX.toFixed(3) + ')';
-        }
-
-        foldNodes.forEach((fold, i) => {
-          const normPos = (i + 0.5) / FOLD_COUNT;
-          const isEven = i % 2 === 0;
-          // Base pleated curtain contour (scalloped hem wave + alternating 3D fold)
-          const baseTilt = isEven ? 7 : -7;
-          const baseDip = Math.sin(normPos * Math.PI * 3) * 3.5 + (isEven ? 2 : -1.5);
-          const baseScaleY = 1 - Math.abs(Math.sin(normPos * Math.PI * 2)) * 0.012;
-
-          let hoverTilt = 0;
-          let hoverDip = 0;
-          let hoverScale = 1;
-
-          if (hoverNormX !== null) {
-            const dist = normPos - hoverNormX;
-            const influence = Math.exp(-(dist * dist) / 0.045);
-            hoverTilt = dist * 38 * influence;
-            hoverDip = -7 * influence;
-            hoverScale = 1 + 0.025 * influence;
+          if (imgRatio > targetRatio) {
+            sw = nh * targetRatio;
+            sx = (nw - sw) * 0.5;
+          } else {
+            sh = nw / targetRatio;
+            sy = (nh - sh) * 0.2;
           }
 
-          const dragTilt = dragPull * (isEven ? 16 : -16) * (0.4 + 0.6 * normPos);
-          const dragDip = pullAbs * Math.sin(normPos * Math.PI * 4) * 5;
+          sampleCtx.clearRect(0, 0, PIXEL_COLS, PIXEL_ROWS);
+          sampleCtx.drawImage(imgEl, sx, sy, sw, sh, 0, 0, PIXEL_COLS, PIXEL_ROWS);
+          return sampleCtx.getImageData(0, 0, PIXEL_COLS, PIXEL_ROWS).data;
+        } catch (_) {
+          return null;
+        }
+      }
 
-          const totalTilt = baseTilt + hoverTilt + dragTilt;
-          const totalDip = baseDip + hoverDip + dragDip;
-          const totalScaleY = baseScaleY * hoverScale;
+      function triggerPixelDissolve(imgEl) {
+        if (reducedMotion || !portraitPixelGrid || pixelCells.length === 0) return;
 
-          fold.style.transform =
-            'translateY(' +
-            totalDip.toFixed(2) +
-            'px) rotateY(' +
-            totalTilt.toFixed(2) +
-            'deg) scaleY(' +
-            totalScaleY.toFixed(3) +
-            ')';
+        const pixels = samplePortraitBlocks(imgEl);
+        pixelCells.forEach((cell, idx) => {
+          cell.style.transitionDelay = '0ms';
+          if (pixels) {
+            const o = idx * 4;
+            cell.style.backgroundColor =
+              'rgb(' + pixels[o] + ', ' + pixels[o + 1] + ', ' + pixels[o + 2] + ')';
+          } else {
+            cell.style.backgroundColor = fallbackPalette[idx % fallbackPalette.length];
+          }
+        });
+
+        portraitPixelGrid.classList.add('is-active');
+        void portraitPixelGrid.offsetWidth;
+
+        window.requestAnimationFrame(() => {
+          pixelCells.forEach((cell) => {
+            const r = Number(cell.dataset.row);
+            const c = Number(cell.dataset.col);
+            const wave = (r + c) / (PIXEL_ROWS + PIXEL_COLS - 2);
+            const jitter = (((r * 13 + c * 7) % 11) / 11) * 140;
+            const delay = Math.round(wave * 240 + jitter);
+            cell.style.transitionDelay = delay + 'ms';
+          });
+          portraitPixelGrid.classList.remove('is-active');
         });
       }
 
       function switchToPortrait(nextIdx) {
         if (nextIdx === activePortraitIdx || brokenSet.has(nextIdx)) return;
         activePortraitIdx = nextIdx;
-        if (!photoCurtainStage) return;
-        photoCurtainStage.querySelectorAll('.curtain-fold-img').forEach((img) => {
-          img.classList.toggle('is-active', Number(img.dataset.portrait) === nextIdx);
+        portraitImgs.forEach((img, idx) => {
+          img.classList.toggle('is-active', idx === nextIdx);
         });
+        triggerPixelDissolve(portraitImgs[nextIdx]);
       }
 
       function stopSwitchLoop() {
@@ -1012,7 +973,6 @@
         if (healthy.length < 2) return;
 
         switchTimer = window.setInterval(() => {
-          if (isDragging) return;
           const available = getHealthyIndices();
           if (available.length < 2) {
             stopSwitchLoop();
@@ -1024,87 +984,35 @@
         }, SWITCH_INTERVAL_MS);
       }
 
-      if (portraitFrame) {
-        buildPhotoCurtain();
-        startSwitchLoop();
+      if (portraitFrame && portraitImgs.length > 0) {
+        buildPixelGrid();
 
-        portraitFrame.addEventListener('pointerenter', (e) => {
-          if (e.pointerType === 'touch') return;
-          const rect = portraitFrame.getBoundingClientRect();
-          if (rect.width) {
-            hoverNormX = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
-            renderCurtainFolds();
-          }
+        portraitImgs.forEach((img, pIdx) => {
+          img.addEventListener('error', () => {
+            brokenSet.add(pIdx);
+            const healthy = getHealthyIndices();
+            if (healthy.length === 0) {
+              stopSwitchLoop();
+              portraitFrame.classList.add('has-error');
+              return;
+            }
+            if (pIdx === activePortraitIdx) {
+              switchToPortrait(healthy[0]);
+            }
+            if (healthy.length < 2) {
+              stopSwitchLoop();
+            }
+          });
         });
 
-        portraitFrame.addEventListener('pointerdown', (e) => {
-          if (portraitFrame.classList.contains('has-error')) return;
-          isDragging = true;
-          dragStartX = e.clientX;
-          portraitFrame.classList.add('is-dragging');
-          portraitFrame.setPointerCapture(e.pointerId);
-        });
-
-        portraitFrame.addEventListener('pointermove', (e) => {
-          const rect = portraitFrame.getBoundingClientRect();
-          if (rect.width) {
-            hoverNormX = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
-          }
-          if (isDragging && rect.width) {
-            const delta = (e.clientX - dragStartX) / (rect.width * 0.65);
-            dragPull = Math.max(-1, Math.min(1, delta));
-          }
-          renderCurtainFolds();
-        });
-
-        function releaseCurtain(e) {
-          if (!isDragging) return;
-          isDragging = false;
-          portraitFrame.classList.remove('is-dragging');
-          if (e && portraitFrame.hasPointerCapture(e.pointerId)) {
-            portraitFrame.releasePointerCapture(e.pointerId);
-          }
-          dragPull = 0;
-          renderCurtainFolds();
+        const firstImg = portraitImgs[0];
+        if (firstImg.complete && firstImg.naturalWidth > 0) {
+          triggerPixelDissolve(firstImg);
+        } else {
+          firstImg.addEventListener('load', () => triggerPixelDissolve(firstImg), { once: true });
         }
 
-        portraitFrame.addEventListener('pointerup', releaseCurtain);
-        portraitFrame.addEventListener('pointercancel', releaseCurtain);
-
-        portraitFrame.addEventListener('pointerleave', () => {
-          if (!isDragging) {
-            hoverNormX = null;
-            dragPull = 0;
-            renderCurtainFolds();
-          }
-        });
-
-        portraitFrame.addEventListener('keydown', (e) => {
-          let handled = true;
-          if (e.key === 'ArrowLeft') {
-            dragPull = Math.max(-1, dragPull - 0.35);
-          } else if (e.key === 'ArrowRight') {
-            dragPull = Math.min(1, dragPull + 0.35);
-          } else if (e.key === 'Enter' || e.key === ' ') {
-            const healthy = getHealthyIndices();
-            if (healthy.length >= 2) {
-              const pos = healthy.indexOf(activePortraitIdx);
-              switchToPortrait(healthy[(pos + 1) % healthy.length]);
-            }
-          } else {
-            handled = false;
-          }
-          if (handled) {
-            e.preventDefault();
-            renderCurtainFolds();
-            window.setTimeout(() => {
-              if (!isDragging) {
-                dragPull = 0;
-                renderCurtainFolds();
-              }
-            }, 600);
-          }
-        });
+        startSwitchLoop();
       }
 
       document.addEventListener('visibilitychange', () => {
@@ -1123,16 +1031,52 @@
         });
       });
 
-      /* 4. One-Time Section Scroll Reveals (B7) */
+      /* 4. Tailored Section Scroll Reveals & Stagger Choreography */
+      const staggerGroups = [
+        '.benefit-card',
+        '.step-card',
+        '.step-number',
+        '.project-card',
+        '.about-detail-box',
+        '.risk-item',
+        '.site-footer .footer-col'
+      ];
+      staggerGroups.forEach((selector) => {
+        document.querySelectorAll(selector).forEach((item, index) => {
+          item.style.setProperty('--stagger', String(index));
+        });
+      });
+
+      const heroSection = document.getElementById('hero');
       const revealSections = document.querySelectorAll('.reveal-section');
+
+      function markSectionSettled(section) {
+        window.setTimeout(() => {
+          section.classList.add('is-settled');
+        }, 950);
+      }
+
       if (reducedMotion || !('IntersectionObserver' in window)) {
-        revealSections.forEach((el) => el.classList.add('is-visible'));
+        if (heroSection) {
+          heroSection.classList.add('is-visible', 'is-settled');
+        }
+        revealSections.forEach((el) => {
+          el.classList.add('is-visible', 'is-settled');
+        });
       } else {
+        if (heroSection) {
+          window.requestAnimationFrame(() => {
+            heroSection.classList.add('is-visible');
+            markSectionSettled(heroSection);
+          });
+        }
+
         const revealObs = new IntersectionObserver(
           (entries, observer) => {
             entries.forEach((entry) => {
               if (entry.isIntersecting) {
                 entry.target.classList.add('is-visible');
+                markSectionSettled(entry.target);
                 observer.unobserve(entry.target);
               }
             });
@@ -1208,6 +1152,111 @@
         }
       }
 
+      /* 5b. Scramble Text on Main Display Headings (Run Once on View, Steady After) */
+      const scrambledHeadings = new WeakSet();
+
+      function scrambleText(target, options = {}) {
+        const el = typeof target === 'string' ? document.querySelector(target) : target;
+        if (!el) return;
+        const durationSec = typeof options.duration === 'number' && options.duration > 0 ? options.duration : 1;
+        if (reducedMotion || scrambledHeadings.has(el)) return;
+        scrambledHeadings.add(el);
+
+        const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+        const textNodes = [];
+        let textNode;
+        while ((textNode = walker.nextNode())) {
+          if (textNode.nodeValue && textNode.nodeValue.trim().length > 0) {
+            textNodes.push({ node: textNode, original: textNode.nodeValue });
+          }
+        }
+        if (textNodes.length === 0) return;
+
+        const slots = [];
+        textNodes.forEach((entry, entryIndex) => {
+          for (let i = 0; i < entry.original.length; i++) {
+            const ch = entry.original[i];
+            if (!/\s/.test(ch)) {
+              slots.push({ entryIndex, index: i, char: ch });
+            }
+          }
+        });
+        if (slots.length === 0) return;
+
+        const lockedHeight = el.getBoundingClientRect().height;
+        if (lockedHeight > 0) {
+          el.style.minHeight = lockedHeight + 'px';
+        }
+
+        const UPPER = 'ABCDEFGHJKLMNPQRSTUVWXYZ';
+        const LOWER = 'abcdefghjkmnpqrstuvwxyz';
+        const DIGITS = '0123456789';
+
+        function randomGlyphFor(ch) {
+          if (/[A-Z]/.test(ch)) return UPPER[Math.floor(Math.random() * UPPER.length)];
+          if (/[a-z]/.test(ch)) return LOWER[Math.floor(Math.random() * LOWER.length)];
+          if (/[0-9]/.test(ch)) return DIGITS[Math.floor(Math.random() * DIGITS.length)];
+          return ch;
+        }
+
+        const durationMs = durationSec * 1000;
+        const startTime = performance.now();
+        let lastStep = -1;
+
+        function tickScramble(now) {
+          const elapsed = now - startTime;
+          const progress = Math.min(1, elapsed / durationMs);
+          const lockedCount = Math.floor(progress * slots.length);
+          const stepIdx = Math.floor(elapsed / 40);
+
+          if (progress < 1 && stepIdx === lastStep) {
+            window.requestAnimationFrame(tickScramble);
+            return;
+          }
+          lastStep = stepIdx;
+
+          const buffers = textNodes.map((entry) => entry.original.split(''));
+          if (progress < 1) {
+            for (let s = lockedCount; s < slots.length; s++) {
+              const slot = slots[s];
+              buffers[slot.entryIndex][slot.index] = randomGlyphFor(slot.char);
+            }
+          }
+
+          textNodes.forEach((entry, idx) => {
+            entry.node.nodeValue = progress >= 1 ? entry.original : buffers[idx].join('');
+          });
+
+          if (progress < 1) {
+            window.requestAnimationFrame(tickScramble);
+          } else {
+            el.style.minHeight = '';
+          }
+        }
+
+        window.requestAnimationFrame(tickScramble);
+      }
+
+      const displayHeadings = Array.from(document.querySelectorAll('[data-scramble-heading]'));
+      if (!reducedMotion && displayHeadings.length > 0) {
+        if ('IntersectionObserver' in window) {
+          const scrambleObs = new IntersectionObserver(
+            (entries, observer) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  scrambleText(entry.target, { duration: 1 });
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.2 }
+          );
+          displayHeadings.forEach((heading) => scrambleObs.observe(heading));
+        } else {
+          displayHeadings.forEach((heading) => scrambleText(heading, { duration: 1 }));
+        }
+      }
+
       /* 6. Project Filtering */
       const filterBtns = Array.from(document.querySelectorAll('[data-filter]'));
       const projectCards = Array.from(document.querySelectorAll('.project-card'));
@@ -1218,8 +1267,17 @@
         let visibleCount = 0;
         projectCards.forEach((card) => {
           const match = category === 'all' || card.getAttribute('data-category') === category;
+          card.classList.remove('is-filter-enter');
+          card.style.animationDelay = '';
           card.classList.toggle('is-hidden', !match);
-          if (match) visibleCount++;
+          if (match) {
+            if (!reducedMotion) {
+              void card.offsetWidth;
+              card.style.animationDelay = visibleCount * 45 + 'ms';
+              card.classList.add('is-filter-enter');
+            }
+            visibleCount++;
+          }
         });
         projectsEmpty.classList.toggle('is-visible', visibleCount === 0);
         filterBtns.forEach((btn) => {
@@ -1481,6 +1539,141 @@
           .replace(/>/g, '&gt;')
           .replace(/"/g, '&quot;')
           .replace(/'/g, '&#39;');
+      }
+
+      /* 10. Scattered Gold Developer Icons & Scroll Parallax Backdrop */
+      const MOTIF_SVGS = {
+        code: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 15 L6 24 L16 33"/><path d="M32 15 L42 24 L32 33"/><path d="M27 11 L21 37"/></svg>',
+        braces: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10 C13 10 13 14 13 18 C13 21 10 24 8 24 C10 24 13 27 13 30 C13 34 13 38 18 38"/><path d="M30 10 C35 10 35 14 35 18 C35 21 38 24 40 24 C38 24 35 27 35 30 C35 34 35 38 30 38"/></svg>',
+        terminal: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 16 L21 24 L11 32"/><path d="M23 33 L37 33"/></svg>',
+        brackets: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10 L11 10 L11 38 L18 38"/><path d="M30 10 L37 10 L37 38 L30 38"/></svg>'
+      };
+
+      const sectionMotifMap = [
+        {
+          selector: '#hero',
+          items: [
+            { glyph: 'code', top: '12%', left: '4%', size: 54, rot: -12, opacity: 0.1, speed: -0.14 },
+            { glyph: 'braces', top: '16%', right: '5%', size: 46, rot: 14, opacity: 0.085, speed: 0.16 },
+            { glyph: 'terminal', bottom: '18%', left: '7%', size: 40, rot: 8, opacity: 0.08, speed: 0.12 },
+            { glyph: 'code', bottom: '10%', left: '47%', size: 48, rot: 10, opacity: 0.075, speed: -0.15 },
+            { glyph: 'brackets', bottom: '14%', right: '3%', size: 42, rot: -14, opacity: 0.09, speed: -0.12 }
+          ]
+        },
+        {
+          selector: '#benefits',
+          items: [
+            { glyph: 'code', top: '7%', right: '6%', size: 56, rot: 12, opacity: 0.1, speed: -0.15 },
+            { glyph: 'brackets', top: '26%', left: '3%', size: 44, rot: -15, opacity: 0.08, speed: 0.14 },
+            { glyph: 'terminal', top: '54%', right: '4%', size: 46, rot: -8, opacity: 0.085, speed: 0.16 },
+            { glyph: 'braces', bottom: '10%', left: '5%', size: 50, rot: 16, opacity: 0.09, speed: -0.13 },
+            { glyph: 'code', bottom: '7%', right: '14%', size: 40, rot: -10, opacity: 0.075, speed: 0.11 }
+          ]
+        },
+        {
+          selector: '.tagline-section',
+          items: [
+            { glyph: 'code', top: '20%', left: '8%', size: 52, rot: -14, opacity: 0.105, speed: -0.14 },
+            { glyph: 'braces', bottom: '18%', right: '9%', size: 48, rot: 15, opacity: 0.095, speed: 0.15 },
+            { glyph: 'brackets', top: '22%', right: '14%', size: 36, rot: -10, opacity: 0.075, speed: 0.12 },
+            { glyph: 'terminal', bottom: '20%', left: '16%', size: 38, rot: 11, opacity: 0.075, speed: -0.11 }
+          ]
+        },
+        {
+          selector: '#process',
+          items: [
+            { glyph: 'terminal', top: '10%', right: '7%', size: 52, rot: 10, opacity: 0.095, speed: -0.15 },
+            { glyph: 'code', top: '34%', left: '3.5%', size: 50, rot: -12, opacity: 0.095, speed: 0.16 },
+            { glyph: 'brackets', bottom: '12%', right: '4%', size: 44, rot: 14, opacity: 0.085, speed: 0.12 },
+            { glyph: 'braces', bottom: '10%', left: '12%', size: 42, rot: -16, opacity: 0.08, speed: -0.12 }
+          ]
+        },
+        {
+          selector: '#projects',
+          items: [
+            { glyph: 'code', top: '6%', right: '5%', size: 58, rot: -10, opacity: 0.1, speed: -0.16 },
+            { glyph: 'braces', top: '28%', left: '2.5%', size: 48, rot: 14, opacity: 0.085, speed: 0.14 },
+            { glyph: 'terminal', top: '52%', right: '3%', size: 46, rot: -14, opacity: 0.085, speed: 0.15 },
+            { glyph: 'brackets', top: '72%', left: '3.5%', size: 44, rot: 12, opacity: 0.08, speed: -0.14 },
+            { glyph: 'code', bottom: '6%', right: '8%', size: 52, rot: 15, opacity: 0.095, speed: -0.13 }
+          ]
+        },
+        {
+          selector: '#quote',
+          items: [
+            { glyph: 'code', top: '10%', left: '4%', size: 54, rot: -13, opacity: 0.1, speed: -0.15 },
+            { glyph: 'brackets', top: '14%', right: '5%', size: 44, rot: 12, opacity: 0.085, speed: 0.14 },
+            { glyph: 'braces', bottom: '14%', left: '6%', size: 48, rot: 16, opacity: 0.09, speed: 0.13 },
+            { glyph: 'terminal', bottom: '10%', right: '4%', size: 46, rot: -11, opacity: 0.085, speed: -0.14 }
+          ]
+        }
+      ];
+
+      const parallaxSections = [];
+
+      sectionMotifMap.forEach((cfg) => {
+        const secEl = document.querySelector(cfg.selector);
+        if (!secEl) return;
+
+        const layer = document.createElement('div');
+        layer.className = 'section-bg-motifs';
+        layer.setAttribute('aria-hidden', 'true');
+
+        const nodes = [];
+        cfg.items.forEach((item) => {
+          const markup = MOTIF_SVGS[item.glyph];
+          if (!markup) return;
+          const span = document.createElement('span');
+          span.className = 'bg-motif-item';
+          span.style.width = item.size + 'px';
+          span.style.height = item.size + 'px';
+          if (item.top) span.style.top = item.top;
+          if (item.bottom) span.style.bottom = item.bottom;
+          if (item.left) span.style.left = item.left;
+          if (item.right) span.style.right = item.right;
+          span.style.setProperty('--motif-rot', item.rot + 'deg');
+          span.style.setProperty('--motif-opacity', String(item.opacity));
+          span.innerHTML = markup;
+          layer.appendChild(span);
+          nodes.push({ el: span, speed: item.speed });
+        });
+
+        secEl.insertBefore(layer, secEl.firstChild);
+        parallaxSections.push({ section: secEl, nodes });
+      });
+
+      if (!reducedMotion && parallaxSections.length > 0) {
+        let parallaxRaf = null;
+
+        function updateMotifParallax() {
+          parallaxRaf = null;
+          const vh = window.innerHeight || document.documentElement.clientHeight;
+          const measurements = parallaxSections.map((entry) => {
+            const rect = entry.section.getBoundingClientRect();
+            return {
+              entry,
+              inRange: rect.bottom > -160 && rect.top < vh + 160,
+              centerOffset: rect.top + rect.height * 0.5 - vh * 0.5
+            };
+          });
+
+          measurements.forEach((m) => {
+            if (!m.inRange) return;
+            m.entry.nodes.forEach((node) => {
+              const offsetY = Math.max(-42, Math.min(42, m.centerOffset * node.speed));
+              node.el.style.setProperty('--motif-y', offsetY.toFixed(2) + 'px');
+            });
+          });
+        }
+
+        function scheduleMotifParallax() {
+          if (parallaxRaf !== null) return;
+          parallaxRaf = window.requestAnimationFrame(updateMotifParallax);
+        }
+
+        window.addEventListener('scroll', scheduleMotifParallax, { passive: true });
+        window.addEventListener('resize', scheduleMotifParallax, { passive: true });
+        updateMotifParallax();
       }
     })();
   </script>

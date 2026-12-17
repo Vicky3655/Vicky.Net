@@ -305,6 +305,14 @@ textarea {
   color: var(--gold-bright);
 }
 
+.caption-3.accent-text:not(.tabular-nums) {
+  font-family: 'Cinzel', serif;
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
 .muted-text {
   color: var(--text-muted);
 }
@@ -314,11 +322,14 @@ textarea {
 }
 
 .tabular-nums {
+  font-family: 'Manrope', sans-serif;
   font-variant-numeric: tabular-nums;
 }
 
 /* Layout Shell */
 .container-shell {
+  position: relative;
+  z-index: 2;
   width: 100%;
   max-width: 1200px;
   margin-left: auto;
@@ -328,6 +339,8 @@ textarea {
 }
 
 .section-block {
+  position: relative;
+  overflow: hidden;
   padding-top: var(--space-900);
   padding-bottom: var(--space-900);
 }
@@ -387,10 +400,12 @@ textarea {
 }
 
 .nav-brand > span {
-  font-size: 18px;
+  font-family: 'Cinzel', serif;
+  font-size: 20px;
   line-height: 24px;
-  font-weight: 600;
-  letter-spacing: -0.01em;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  color: var(--gold-bright);
 }
 
 .nav-brand:hover {
@@ -632,6 +647,8 @@ textarea {
 
 /* Hero Section (A2, B5) */
 .hero-section {
+  position: relative;
+  overflow: hidden;
   padding-top: var(--space-900);
   padding-bottom: var(--space-800);
   margin-top: var(--space-400);
@@ -684,157 +701,21 @@ textarea {
   white-space: nowrap;
 }
 
-/* Hero Visual Card (Nested radius: 24px - 16px = 8px) */
+/* Hero Visual Frameless Portrait */
 .hero-visual-card {
   position: relative;
-  background-color: var(--bg-card);
-  border: 1px solid var(--border-subtle);
-  border-radius: 24px;
-  padding: var(--space-200);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-200);
+  display: block;
 }
 
 .hero-portrait-frame {
   position: relative;
   width: 100%;
   aspect-ratio: 4 / 5;
-  border-radius: 8px;
+  border-radius: 14px;
   overflow: hidden;
   background-color: var(--bg-canvas);
-  cursor: grab;
-  touch-action: none;
-  user-select: none;
-  -webkit-user-select: none;
-  outline: none;
-  perspective: 900px;
 }
 
-.hero-portrait-frame:focus-visible {
-  box-shadow: 0 0 0 2px var(--bg-canvas), 0 0 0 4px var(--gold-bright);
-}
-
-.hero-portrait-frame.is-dragging {
-  cursor: grabbing;
-}
-
-/* Subtle top curtain-rod gold hairline & header gather shadow */
-.hero-portrait-frame::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 22px;
-  z-index: 4;
-  pointer-events: none;
-  border-top: 2px solid rgba(240, 192, 64, 0.45);
-  background: linear-gradient(180deg, rgba(19, 18, 9, 0.52) 0%, transparent 100%);
-}
-
-.hero-portrait-frame::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 5;
-  pointer-events: none;
-  border-radius: inherit;
-  box-shadow: inset 0 0 0 1px rgba(240, 192, 64, 0.14);
-}
-
-/* Photo-Curtain Folds Container */
-.photo-curtain-stage {
-  position: absolute;
-  inset: 0 0 8px 0;
-  display: flex;
-  align-items: stretch;
-  transform-style: preserve-3d;
-  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.hero-portrait-frame.is-dragging .photo-curtain-stage {
-  transition: none;
-}
-
-.curtain-fold {
-  position: relative;
-  flex: 1 1 0;
-  height: 100%;
-  overflow: hidden;
-  transform-origin: top center;
-  will-change: transform;
-  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
-  border-bottom-left-radius: 10px;
-  border-bottom-right-radius: 10px;
-}
-
-.hero-portrait-frame.is-dragging .curtain-fold {
-  transition: transform 60ms linear;
-}
-
-/* Alternating curtain pleat light & shadow directly on the image */
-.curtain-fold::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 3;
-  pointer-events: none;
-  background: linear-gradient(
-    90deg,
-    rgba(0, 0, 0, 0.34) 0%,
-    rgba(255, 255, 255, 0.08) 38%,
-    rgba(0, 0, 0, 0.03) 68%,
-    rgba(0, 0, 0, 0.38) 100%
-  );
-  mix-blend-mode: multiply;
-}
-
-.curtain-fold:nth-child(even)::after {
-  background: linear-gradient(
-    90deg,
-    rgba(0, 0, 0, 0.36) 0%,
-    rgba(0, 0, 0, 0.02) 32%,
-    rgba(255, 255, 255, 0.09) 64%,
-    rgba(0, 0, 0, 0.32) 100%
-  );
-}
-
-/* Subtle vertical sheen highlight on pleat crests */
-.curtain-fold::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 3;
-  pointer-events: none;
-  background: linear-gradient(
-    90deg,
-    transparent 24%,
-    rgba(255, 245, 220, 0.08) 48%,
-    transparent 74%
-  );
-}
-
-.curtain-fold-img {
-  position: absolute;
-  top: 0;
-  height: 100%;
-  max-width: none;
-  object-fit: cover;
-  object-position: center 20%;
-  opacity: 0;
-  z-index: 1;
-  pointer-events: none;
-  will-change: opacity, transform;
-  transition: opacity 720ms cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.curtain-fold-img.is-active {
-  opacity: 1;
-  z-index: 2;
-}
-
-/* Fallback static image elements before JS mounts folds */
 .hero-portrait-img {
   position: absolute;
   inset: 0;
@@ -843,20 +724,49 @@ textarea {
   object-fit: cover;
   object-position: center 20%;
   opacity: 0;
+  transform: scale(1.02);
   z-index: 1;
   pointer-events: none;
+  will-change: opacity, transform;
+  transition:
+    opacity 760ms var(--ease-base),
+    transform 900ms var(--ease-base);
 }
 
 .hero-portrait-img.is-active {
   opacity: 1;
+  transform: scale(1);
   z-index: 2;
 }
 
-.hero-portrait-frame.has-folds .hero-portrait-img {
-  display: none;
+/* Crisp 8x10 Pixel-Block Grid Dissolve Overlay */
+.portrait-pixel-grid {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(10, 1fr);
+  pointer-events: none;
 }
 
-.hero-portrait-frame.has-error .photo-curtain-stage {
+.portrait-pixel-cell {
+  opacity: 0;
+  transform: scale(0.84);
+  will-change: opacity, transform;
+  transition:
+    opacity 420ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 460ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.portrait-pixel-grid.is-active .portrait-pixel-cell {
+  opacity: 0.94;
+  transform: scale(1);
+  transition: none;
+}
+
+.hero-portrait-frame.has-error .portrait-pixel-grid,
+.hero-portrait-frame.has-error .hero-portrait-img {
   display: none;
 }
 
@@ -877,13 +787,6 @@ textarea {
 
 .hero-portrait-frame.has-error .hero-portrait-fallback {
   display: flex;
-}
-
-.hero-visual-meta {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-200);
 }
 
 /* Problem to Solution Banner */
@@ -952,6 +855,8 @@ textarea {
 
 /* Mandatory Tagline Reveal Section (B11) */
 .tagline-section {
+  position: relative;
+  overflow: hidden;
   padding-top: var(--space-900);
   padding-bottom: var(--space-900);
   background-color: var(--bg-canvas);
@@ -1414,6 +1319,15 @@ textarea {
   opacity: 0.85;
 }
 
+.footer-brand > span {
+  font-family: 'Cinzel', serif;
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  color: var(--gold-bright);
+}
+
 .footer-brand-logo {
   width: 36px;
   height: 36px;
@@ -1579,16 +1493,280 @@ textarea {
   margin-top: var(--space-100);
 }
 
-/* Scroll Reveal (B7: reveal once, 32px rise, 700ms) */
+/* Scroll Reveal & Section Motion Choreography */
 .reveal-section {
   opacity: 0;
-  transform: translateY(32px);
+  transform: translateY(28px);
   transition: opacity var(--duration-reveal) var(--ease-base), transform var(--duration-reveal) var(--ease-base);
 }
 
 .reveal-section.is-visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* Hero Staggered Arrival */
+html.js-motion .hero-section:not(.is-visible) .hero-copy-col > *,
+html.js-motion .hero-section:not(.is-visible) .hero-visual-card {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.hero-section .hero-copy-col > *,
+.hero-section .hero-visual-card {
+  transition:
+    opacity 620ms var(--ease-base),
+    transform 680ms var(--ease-base);
+}
+
+.hero-section .hero-copy-col > *:nth-child(1) { transition-delay: 40ms; }
+.hero-section .hero-copy-col > *:nth-child(2) { transition-delay: 110ms; }
+.hero-section .hero-copy-col > *:nth-child(3) { transition-delay: 190ms; }
+.hero-section .hero-copy-col > *:nth-child(4) { transition-delay: 260ms; }
+.hero-section .hero-visual-card { transition-delay: 150ms; }
+
+.hero-section.is-settled .hero-copy-col > *,
+.hero-section.is-settled .hero-visual-card {
+  transition-delay: 0ms;
+}
+
+/* Services: Opposing Problem/Solution Glide & Benefit Stagger */
+html.js-motion #benefits:not(.is-visible) .problem-card {
+  opacity: 0;
+  transform: translateX(-24px);
+}
+
+html.js-motion #benefits:not(.is-visible) .solution-card {
+  opacity: 0;
+  transform: translateX(24px);
+}
+
+#benefits .problem-card,
+#benefits .solution-card {
+  transition:
+    opacity 640ms var(--ease-base),
+    transform 700ms var(--ease-base),
+    border-color var(--duration-hover) var(--ease-base);
+}
+
+#benefits.is-visible .problem-card {
+  transition-delay: 80ms;
+}
+
+#benefits.is-visible .solution-card {
+  transition-delay: 160ms;
+}
+
+#benefits.is-settled .problem-card,
+#benefits.is-settled .solution-card {
+  transition-delay: 0ms;
+}
+
+html.js-motion #benefits:not(.is-visible) .benefit-card {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+#benefits .benefit-card {
+  transition:
+    opacity 560ms var(--ease-base),
+    transform 600ms var(--ease-base),
+    border-color var(--duration-hover) var(--ease-base);
+}
+
+#benefits.is-visible:not(.is-settled) .benefit-card {
+  transition-delay: calc(var(--stagger, 0) * 75ms + 120ms);
+}
+
+#benefits.is-settled .benefit-card {
+  transition:
+    border-color var(--duration-hover) var(--ease-base),
+    transform var(--duration-hover) var(--ease-base);
+  transition-delay: 0ms;
+}
+
+/* Process: Sequential 01 -> 02 -> 03 Step Reveal */
+html.js-motion #process:not(.is-visible) .step-card {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+html.js-motion #process:not(.is-visible) .step-number {
+  opacity: 0.3;
+  transform: scale(0.9);
+  transform-origin: left center;
+}
+
+#process .step-card {
+  transition:
+    opacity 580ms var(--ease-base),
+    transform 640ms var(--ease-base),
+    border-color var(--duration-hover) var(--ease-base);
+}
+
+#process .step-number {
+  transition:
+    opacity 540ms var(--ease-base),
+    transform 600ms var(--ease-base);
+}
+
+#process.is-visible:not(.is-settled) .step-card,
+#process.is-visible:not(.is-settled) .step-number {
+  transition-delay: calc(var(--stagger, 0) * 110ms + 90ms);
+}
+
+#process.is-settled .step-card {
+  transition-delay: 0ms;
+}
+
+/* Projects: Filter Group, Staggered Grid & About Detail Tiles */
+html.js-motion #projects:not(.is-visible) .filter-group {
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+#projects .filter-group {
+  transition: opacity 520ms var(--ease-base) 90ms, transform 560ms var(--ease-base) 90ms;
+}
+
+html.js-motion #projects:not(.is-visible) .project-card {
+  opacity: 0;
+  transform: translateY(26px);
+}
+
+#projects .project-card {
+  transition:
+    opacity 560ms var(--ease-base),
+    transform 620ms var(--ease-base),
+    border-color var(--duration-hover) var(--ease-base);
+}
+
+#projects.is-visible:not(.is-settled) .project-card {
+  transition-delay: calc(var(--stagger, 0) * 75ms + 110ms);
+}
+
+#projects.is-settled .project-card {
+  transition:
+    border-color var(--duration-hover) var(--ease-base),
+    transform var(--duration-hover) var(--ease-base);
+  transition-delay: 0ms;
+}
+
+.project-card.is-filter-enter {
+  animation: projectCardFilterIn 360ms var(--ease-base) both;
+}
+
+@keyframes projectCardFilterIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+html.js-motion #projects:not(.is-visible) .about-proof-panel {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+#projects .about-proof-panel {
+  transition: opacity 640ms var(--ease-base) 180ms, transform 680ms var(--ease-base) 180ms;
+}
+
+html.js-motion #projects:not(.is-visible) .about-detail-box {
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+#projects .about-detail-box {
+  transition: opacity 520ms var(--ease-base), transform 560ms var(--ease-base);
+}
+
+#projects.is-visible:not(.is-settled) .about-detail-box {
+  transition-delay: calc(var(--stagger, 0) * 75ms + 240ms);
+}
+
+/* Quote: Sequential Assurance Checklist & Elevated Form Card */
+html.js-motion #quote:not(.is-visible) .risk-item {
+  opacity: 0;
+  transform: translateX(-18px);
+}
+
+#quote .risk-item {
+  transition: opacity 540ms var(--ease-base), transform 580ms var(--ease-base);
+}
+
+#quote.is-visible:not(.is-settled) .risk-item {
+  transition-delay: calc(var(--stagger, 0) * 90ms + 90ms);
+}
+
+html.js-motion #quote:not(.is-visible) .direct-channels {
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+#quote .direct-channels {
+  transition: opacity 540ms var(--ease-base) 320ms, transform 580ms var(--ease-base) 320ms;
+}
+
+html.js-motion #quote:not(.is-visible) .quote-form-card {
+  opacity: 0;
+  transform: translateY(24px) scale(0.985);
+}
+
+#quote .quote-form-card {
+  transition: opacity 640ms var(--ease-base) 140ms, transform 680ms var(--ease-base) 140ms;
+}
+
+/* Footer: Gentle Column Stagger */
+html.js-motion .site-footer.reveal-section:not(.is-visible) .footer-col,
+html.js-motion .site-footer.reveal-section:not(.is-visible) .footer-bottom {
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+.site-footer.reveal-section .footer-col,
+.site-footer.reveal-section .footer-bottom {
+  transition: opacity 520ms var(--ease-base), transform 560ms var(--ease-base);
+}
+
+.site-footer.reveal-section.is-visible .footer-col {
+  transition-delay: calc(var(--stagger, 0) * 65ms + 60ms);
+}
+
+.site-footer.reveal-section.is-visible .footer-bottom {
+  transition-delay: 280ms;
+}
+
+/* Ambient Scattered Gold Developer Motifs (Scroll Parallax) */
+.section-bg-motifs {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.bg-motif-item {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold-bright);
+  opacity: var(--motif-opacity, 0.09);
+  transform: translate3d(0, var(--motif-y, 0px), 0) rotate(var(--motif-rot, 0deg));
+  will-change: transform;
+}
+
+.bg-motif-item svg {
+  width: 100%;
+  height: 100%;
+  display: block;
 }
 
 /* Responsive Breakpoints (390px verified) */
@@ -1667,6 +1845,11 @@ textarea {
   .about-proof-panel {
     padding: var(--space-200);
   }
+
+  .bg-motif-item {
+    opacity: calc(var(--motif-opacity, 0.09) * 0.78);
+    transform: translate3d(0, var(--motif-y, 0px), 0) rotate(var(--motif-rot, 0deg)) scale(0.74);
+  }
 }
 
 /* Reduced Motion Compliance (B7, B11) */
@@ -1675,9 +1858,27 @@ textarea {
     scroll-behavior: auto;
   }
 
-  .reveal-section {
-    transform: none;
-    transition: opacity var(--duration-hover) var(--ease-base);
+  .reveal-section,
+  .hero-section .hero-copy-col > *,
+  .hero-section .hero-visual-card,
+  #benefits .problem-card,
+  #benefits .solution-card,
+  #benefits .benefit-card,
+  #process .step-card,
+  #process .step-number,
+  #projects .filter-group,
+  #projects .project-card,
+  #projects .about-proof-panel,
+  #projects .about-detail-box,
+  #quote .risk-item,
+  #quote .direct-channels,
+  #quote .quote-form-card,
+  .site-footer.reveal-section .footer-col,
+  .site-footer.reveal-section .footer-bottom {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: opacity var(--duration-hover) var(--ease-base) !important;
+    transition-delay: 0ms !important;
   }
 
   .reveal-section.is-visible {
@@ -1689,12 +1890,17 @@ textarea {
     transition: none;
   }
 
+  .portrait-pixel-grid {
+    display: none !important;
+  }
+
+  .bg-motif-item {
+    transform: rotate(var(--motif-rot, 0deg)) !important;
+  }
+
   .mobile-drawer,
   .mobile-drawer-link,
   .hero-portrait-img,
-  .curtain-fold,
-  .curtain-fold-img,
-  .photo-curtain-stage,
   .project-thumb-img,
   .benefit-card,
   .project-card,
