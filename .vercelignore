@@ -1,0 +1,8 @@
+.aistudio
+.github
+.git
+node_modules
+public
+dist
+README.md
+bun.lock
