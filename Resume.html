@@ -10,7 +10,9 @@
   <meta property="og:title" content="Resume | Vicky's.Net">
   <meta property="og:description" content="Curriculum Vitae and verified credentials of frontend developer and web designer Chime Victor Chinagorom.">
   <meta property="og:image" content="IMG_7215.jpg">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/jpeg" href="20250612_011836.jpg">
+  <link rel="shortcut icon" type="image/jpeg" href="20250612_011836.jpg">
+  <link rel="apple-touch-icon" href="20250612_011836.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -795,7 +797,13 @@
         <a href="index.html#benefits" class="nav-link title-4">Services</a>
         <a href="index.html#process" class="nav-link title-4">Process</a>
         <a href="index.html#projects" class="nav-link title-4">Projects</a>
-        <a href="Resume.html" class="nav-link title-4" aria-current="true">Resume</a>
+        <a href="Resume.html" class="nav-link title-4 nav-link-with-icon" aria-current="true" title="Password-protected resume">
+          <span>Resume</span>
+          <svg class="nav-lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="11" width="16" height="10" rx="2"/>
+            <path class="nav-lock-shackle" d="M8 11V7a4 4 0 0 1 8 0v4"/>
+          </svg>
+        </a>
       </div>
 
       <div class="nav-actions">
@@ -824,7 +832,13 @@
       <a href="index.html#benefits" class="mobile-drawer-link title-1" data-drawer-link>Services</a>
       <a href="index.html#process" class="mobile-drawer-link title-1" data-drawer-link>Process</a>
       <a href="index.html#projects" class="mobile-drawer-link title-1" data-drawer-link>Projects</a>
-      <a href="Resume.html" class="mobile-drawer-link title-1 accent-text" data-drawer-link>Resume</a>
+      <a href="Resume.html" class="mobile-drawer-link title-1 accent-text nav-link-with-icon" data-drawer-link title="Password-protected resume">
+        <span>Resume</span>
+        <svg class="nav-lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="4" y="11" width="16" height="10" rx="2"/>
+          <path class="nav-lock-shackle" d="M8 11V7a4 4 0 0 1 8 0v4"/>
+        </svg>
+      </a>
       <a href="index.html#quote" class="mobile-drawer-link title-1" data-drawer-link>Request a project quote</a>
     </div>
     <div class="mobile-drawer-footer">
@@ -1577,6 +1591,7 @@
         sessionStorage.setItem(SESSION_KEY, 'true');
         showError('');
         lockAttempts.textContent = '';
+        setNavPadlockUnlocked(true);
         lockScreen.classList.add('unlocking');
         window.setTimeout(() => revealResume(true), reducedMotion ? 80 : 380);
       } else {
@@ -1596,10 +1611,18 @@
       }
     }
 
+    function setNavPadlockUnlocked(unlocked) {
+      document.querySelectorAll('.nav-link-with-icon').forEach((link) => {
+        link.classList.toggle('is-unlocked', unlocked);
+        link.setAttribute('title', unlocked ? 'Resume unlocked' : 'Password-protected resume');
+      });
+    }
+
     function revealResume(animate) {
       lockScreen.style.display = 'none';
       resumeContent.classList.add('unlocked');
       document.body.style.overflow = '';
+      setNavPadlockUnlocked(true);
 
       if (animate && !reducedMotion) {
         window.setTimeout(initReveal, 120);

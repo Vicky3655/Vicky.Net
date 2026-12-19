@@ -447,6 +447,30 @@ textarea {
   background-color: var(--bg-card);
 }
 
+.nav-link-with-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-lock-icon {
+  width: 14px;
+  height: 14px;
+  color: var(--gold-bright);
+  flex-shrink: 0;
+  overflow: visible;
+}
+
+.nav-lock-shackle {
+  transform-box: view-box;
+  transform-origin: 8px 11px;
+  transition: transform 360ms var(--ease-base);
+}
+
+.nav-link-with-icon.is-unlocked .nav-lock-shackle {
+  transform: translateY(-2.2px) rotate(-28deg);
+}
+
 .nav-actions {
   display: flex;
   align-items: center;
@@ -625,6 +649,15 @@ textarea {
 
 .mobile-drawer-link:hover {
   background-color: var(--bg-elevated);
+}
+
+.mobile-drawer-link.nav-link-with-icon {
+  gap: 10px;
+}
+
+.mobile-drawer-link .nav-lock-icon {
+  width: 18px;
+  height: 18px;
 }
 
 .mobile-drawer.is-open .mobile-drawer-link {
@@ -1912,5 +1945,9 @@ html.js-motion .site-footer.reveal-section:not(.is-visible) .footer-bottom {
 
   .skeleton-bar {
     animation: none;
+  }
+
+  .nav-lock-shackle {
+    transition: none !important;
   }
 }
