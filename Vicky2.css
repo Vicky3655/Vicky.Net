@@ -1068,9 +1068,10 @@ textarea {
 
 .project-actions {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-200);
+  gap: var(--space-100);
   padding-top: var(--space-100);
 }
 
@@ -1419,6 +1420,8 @@ textarea {
   align-items: center;
   justify-content: center;
   padding: var(--space-200);
+  overflow-y: auto;
+  overscroll-behavior: contain;
   background-color: rgba(0, 0, 0, 0.85);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -1437,8 +1440,9 @@ textarea {
 .modal-panel {
   width: 100%;
   max-width: 720px;
-  max-height: 90vh;
+  max-height: calc(100dvh - 32px);
   overflow-y: auto;
+  overscroll-behavior: contain;
   background-color: var(--bg-card);
   border: 1px solid var(--border-subtle);
   border-radius: 24px;
@@ -1456,14 +1460,20 @@ textarea {
 
 .modal-header {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: var(--space-200);
+}
+
+.modal-header > div {
+  min-width: 0;
+  flex: 1;
 }
 
 .modal-close-btn {
   width: 40px;
   height: 40px;
+  flex-shrink: 0;
   border-radius: 8px;
   border: 1px solid var(--border-subtle);
   background-color: var(--bg-surface);
@@ -1484,11 +1494,19 @@ textarea {
 }
 
 .modal-media-img {
+  display: block;
   width: 100%;
+  aspect-ratio: 16 / 10;
+  height: auto;
   max-height: 420px;
+  flex-shrink: 0;
   object-fit: cover;
   border-radius: 8px;
   border: 1px solid var(--border-subtle);
+}
+
+.modal-label-mobile {
+  display: none;
 }
 
 /* 404 Page Layout */
@@ -1882,6 +1900,55 @@ html.js-motion .site-footer.reveal-section:not(.is-visible) .footer-bottom {
   .bg-motif-item {
     opacity: calc(var(--motif-opacity, 0.09) * 0.78);
     transform: translate3d(0, var(--motif-y, 0px), 0) rotate(var(--motif-rot, 0deg)) scale(0.74);
+  }
+
+  .modal-backdrop {
+    padding: var(--space-100);
+  }
+
+  .modal-panel {
+    max-height: calc(100dvh - 24px);
+    padding: var(--space-200);
+    gap: var(--space-100);
+    border-radius: 18px;
+  }
+
+  .modal-header {
+    gap: var(--space-100);
+  }
+
+  .modal-header .heading-5 {
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  .modal-media-img {
+    max-height: 240px;
+  }
+
+  .modal-actions {
+    flex-wrap: nowrap;
+    gap: var(--space-75);
+    padding-top: var(--space-50);
+  }
+
+  .modal-actions .btn-primary,
+  .modal-actions .btn-secondary {
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 44px;
+    padding: 12px 10px;
+    font-size: 13px;
+    line-height: 18px;
+    text-align: center;
+  }
+
+  .modal-label-desktop {
+    display: none;
+  }
+
+  .modal-label-mobile {
+    display: inline;
   }
 }
 
